@@ -1,0 +1,1822 @@
+<!DOCTYPE html>
+<html lang="it" style="background-color:#0B0C10">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#0B0C10" />
+<meta name="color-scheme" content="dark" />
+<meta name="robots" content="max-image-preview:large" />
+<meta name="google-adsense-account" content="ca-pub-7467890219483381" />
+<script>
+/* Microsoft Clarity — ALL web pages, WEB ONLY behind the same native guard as
+   the AdSense loader below (these pages ship inside the native bundle too).
+
+   ⚠️ CONSENT-GATED IN EUROPE. This must stay byte-for-byte equivalent to the
+   gate in index.html: these static club pages carry ~39% of all play and are
+   where most European search traffic actually lands, so gating only the SPA
+   would leave the larger half unconsented. See public/consent.js. */
+(function(){try{
+  var native = location.protocol === 'capacitor:' ||
+    (window.Capacitor && typeof Capacitor.isNativePlatform === 'function' && Capacitor.isNativePlatform()) ||
+    document.documentElement.classList.contains('native-app');
+  if (native) return;
+  window.clarity = window.clarity || function(){(window.clarity.q = window.clarity.q || []).push(arguments);};
+  var needsConsent = true;
+  /* 'UTC'/'' count as in-scope — fingerprint-hardened browsers report UTC
+     wherever they are, and reading that as non-European would silently track
+     exactly the visitors most likely to object. See index.html. */
+  try { var tz = (Intl.DateTimeFormat().resolvedOptions().timeZone || '');
+        needsConsent = tz.indexOf('Europe/') === 0 || ' Atlantic/Reykjavik Atlantic/Canary Atlantic/Madeira Atlantic/Azores Atlantic/Jan_Mayen Arctic/Longyearbyen Asia/Nicosia Asia/Famagusta Africa/Ceuta Indian/Reunion Indian/Mayotte America/Guadeloupe America/Martinique America/Cayenne America/Marigot America/St_Barthelemy '.indexOf(' ' + tz + ' ') > -1 || tz === 'UTC' || tz === ''; }
+  catch (e) { needsConsent = true; }
+  var choice = null;
+  try { choice = localStorage.getItem('biq_consent_analytics'); } catch (e) {}
+  if (choice !== 'denied' && (!needsConsent || choice === 'granted')) {
+    var c = document.createElement('script');
+    c.async = true;
+    c.src = 'https://www.clarity.ms/tag/xqwevk9brq';
+    document.head.appendChild(c);
+    /* PostHog rides the same decision — see public/ph.js. */
+    var ph = document.createElement('script');
+    ph.async = true;
+    ph.src = '/ph.js';
+    document.head.appendChild(ph);
+  } else if (choice !== 'denied') {
+    /* ⚠️ DEFER THE BAR ON PAGES WHOSE POINT IS A PLAYABLE QUESTION.
+       index.html sets this flag for deep links and the homepage; the static
+       generator injected the SAME consent.js and never set it, so every club
+       and list page got the bar on load. Measured in WebKit (Safari's engine)
+       on an iPhone 13 at 390x664, 2026-09-02: on /quiz/arsenal/ the four
+       answer options sit at y=467/524/581/638 and the bar's top edge is at
+       y=492 — so options B, C and D are covered and option A is clipped
+       mid-word, on the best-converting arrival on the site.
+       The bar gates CLARITY, not gameplay, and Clarity stays off until
+       consent, so nothing is collected while we wait. consent.js triggers on
+       a scroll past ~90% of a viewport or a 60s dwell — never on tap, so
+       answering the taster cannot summon it over the next question. */
+    window.__biqConsentDefer = true;
+    var b = document.createElement('script');
+    b.src = '/consent.js';
+    b.defer = true;
+    document.head.appendChild(b);
+  }
+}catch(e){}})();
+</script>
+
+<title>Quiz Juventus — La Vecchia Signora | Ball IQ</title>
+<meta name="description" content="Quiz sulla Juventus gratuito, con risposte spiegate: Platini, Del Piero, i 102 punti di Conte, la Champions League 1996 e la dinastia dei nove Scudetti." />
+<link rel="canonical" href="https://balliq.app/it/quiz/juventus/" />
+<link rel="alternate" hreflang="it" href="https://balliq.app/it/quiz/juventus/" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://balliq.app/it/quiz/juventus/" />
+<meta property="og:title" content="Quiz Juventus — La Vecchia Signora | Ball IQ" />
+<meta property="og:description" content="Quiz sulla Juventus gratuito, con risposte spiegate: Platini, Del Piero, i 102 punti di Conte, la Champions League 1996 e la dinastia dei nove Scudetti." />
+<meta property="og:image" content="https://balliq.app/api/og?t=club&n=Juventus&k=Quiz+sul+club&b=JUV&c=%23000000" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Ball IQ, quiz di calcio" />
+<meta property="og:site_name" content="Ball IQ" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Quiz Juventus — La Vecchia Signora | Ball IQ" />
+<meta name="twitter:description" content="Quiz sulla Juventus gratuito, con risposte spiegate: Platini, Del Piero, i 102 punti di Conte, la Champions League 1996 e la dinastia dei nove Scudetti." />
+<meta name="twitter:image" content="https://balliq.app/api/og?t=club&n=Juventus&k=Quiz+sul+club&b=JUV&c=%23000000" />
+<link rel="icon" type="image/png" href="/favicon-32.png" sizes="32x32" />
+<link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192" />
+<meta name="apple-itunes-app" content="app-id=6775975961" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<!-- ⚠️ SPLIT BY ROLE, mirroring index.html:66-77. These pages carried ONE
+     combined link on display=swap, so Inter — the body face — swapped in late
+     and reflowed every block of text on the page. MEASURED on /quiz/liverpool/
+     2026-08-21: a real interactive session logged CLS 0.111 with the largest
+     single shift (0.0738) attributed to .hero-body and .hero-glow, while the
+     Lighthouse LAB run reported 0.004 and saw nothing. The lab misses it
+     because it never plays the quiz and warms the font cache; Clarity's field
+     numbers (0.198 on /quiz/premier-league/) are the honest ones.
+     Anton is the display face — one headline, a late swap is better than
+     losing the hero's identity — so it keeps swap. Inter and JetBrains Mono
+     are TEXT, where a mid-visit metric change is the shift itself. The app
+     made exactly this split months ago; the SEO generator never got it. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap" media="print" onload="this.media='all'" />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=optional" media="print" onload="this.media='all'" />
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap" /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=optional" /></noscript>
+<style>
+  
+  :root{--bg:#0B0C10;--bg2:#0F1116;--card:#13151C;--card2:#1B1E27;--bd:#242730;--bd2:#2F3240;--bd3:#3E4150;--grn:#58CC02;--grn-ink:#06230C;--grn-soft:#8AE042;--amber:#FFC107;--wrong:#FF4747;--tx:#F0F1F5;--tx2:#E8EAF0;--tx3:#9BA0B8;--tx4:#8A8E99;--mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;--font:'Inter',system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;--s1:var(--card);--s2:var(--card2);--s3:#232631;--border:var(--bd);--border2:var(--bd2);--text:var(--tx);--t1:var(--tx);--t2:var(--tx3);--t3:var(--tx4);--accent:var(--grn);--accent-dim:rgba(88,204,2,0.10);--accent-b:rgba(88,204,2,0.28);--green:var(--grn);--green-l:rgba(88,204,2,0.10);--green-ink:var(--grn);--red:var(--wrong);--red-l:rgba(255,71,71,0.10);--gold:var(--amber);--gold-l:rgba(255,193,7,0.10);--gold-b:rgba(255,193,7,0.30);--gold-ink:#241B00;--info:var(--amber);--btn-shine:inset 0 1.5px 0 rgba(255,255,255,0.30), inset 0 -2px 0 rgba(0,0,0,0.12);--btn-glow:0 8px 22px -8px rgba(88,204,2,0.55);--r:14px;--sh:0 2px 12px rgba(0,0,0,0.5),0 1px 3px rgba(0,0,0,0.3);--sh-lg:0 8px 40px rgba(0,0,0,0.6),0 2px 8px rgba(0,0,0,0.3)}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{background:var(--bg);-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{font-family:var(--font);background:var(--bg);color:#F0F1F5;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:var(--grn-soft);text-decoration:none}
+  
+  .prose a, .ff p a, .sub a, .foot-copy a, p.lede a, .fw-lede a, .taster-note a,
+  .sec > p a, .crumbs a[href]:not(:last-child) {
+    text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px;
+    text-decoration-color:rgba(136,224,64,.55);
+  }
+  .prose a:hover, .ff p a:hover, .sub a:hover, .sec > p a:hover {
+    text-decoration-color:currentColor;
+  }
+  a:hover{text-decoration:underline}
+  main{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,44px)}
+  
+  
+  .narrow{max-width:760px}
+  h2{font-size:clamp(22px,3.2vw,32px);font-weight:800;letter-spacing:-.02em;color:#fff;line-height:1.12;margin:0 0 16px}
+
+  .fd-skip{position:absolute;left:-9999px;top:8px;z-index:200;padding:10px 14px;background:var(--grn);color:var(--grn-ink);font-weight:700;border-radius:8px}
+  .fd-skip:focus{left:8px}
+  .fd-w{max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,44px)}
+  .fd-head{position:sticky;top:0;z-index:100;background:var(--bg);border-bottom:1px solid var(--bd)}
+  .fd-head-in{display:flex;align-items:center;gap:22px;height:60px}
+  .fd-mark{display:inline-flex;align-items:center;gap:9px;font-weight:800;font-size:18px;letter-spacing:-.01em;flex:0 0 auto;color:var(--tx)}
+  .fd-mark:hover{text-decoration:none}
+  .fd-mark img{display:block;width:26px;height:26px}
+  .fd-nav{display:flex;gap:4px}
+  .fd-nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;border-radius:8px;font-size:14px;font-weight:600;color:var(--tx3)}
+  .fd-nav a:hover{color:var(--tx);background:var(--card);text-decoration:none}
+  .fd-nav a.is-active{color:var(--tx)}
+  .fd-find{position:relative;flex:1 1 auto;max-width:420px;margin-left:auto}
+  .fd-find-ic{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--tx4);pointer-events:none;display:flex}
+  .fd-find-in{width:100%;height:40px;padding:0 12px 0 38px;border-radius:10px;background:var(--card);border:1px solid var(--bd);color:var(--tx);font:inherit;font-size:16px;outline:none;-webkit-appearance:none;appearance:none}
+  .fd-find-in::placeholder{color:var(--tx4)}
+  .fd-find-in:focus{border-color:var(--bd2);background:var(--card2)}
+  .fd-find-in::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+  .fd-find-res{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:120;padding:6px;background:var(--card);border:1px solid var(--bd);border-radius:12px;box-shadow:0 18px 44px rgba(0,0,0,.55)}
+  .fd-find-res[hidden]{display:none}
+  .fd-find-row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:12px;min-height:44px;padding:8px 10px;border-radius:8px;font-size:15px;font-weight:600;color:var(--tx)}
+  .fd-find-row:hover{background:var(--card2);text-decoration:none}
+  .fd-find-sub{font-size:12.5px;font-weight:500;color:var(--tx4)}
+  .fd-find-go{font-size:12.5px;font-weight:700;color:var(--grn)}
+  .fd-find-empty{padding:10px;font-size:13.5px;color:var(--tx3)}
+  .fd-find-empty a{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
+  .fd-signin{flex:0 0 auto;display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:600;color:var(--tx3);padding:0 10px}
+  .fd-signin:hover{color:var(--tx);text-decoration:none}
+  
+.fd-nav .fd-nav-signin{display:none}
+  
+  .fd-nav .fd-nav-app,.fd-head-app{display:none}
+  .fd-nav.is-open .fd-nav-app{color:var(--grn);font-weight:700}
+  .fd-burger{display:none;flex:0 0 auto;width:44px;height:44px;border:0;background:none;color:var(--tx);cursor:pointer;border-radius:8px}
+  .fd-foot{border-top:1px solid var(--bd);background:var(--bg2);padding:36px 0 28px;margin-top:36px}
+  .fd-foot-in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px}
+  .fd-foot-col{display:flex;flex-direction:column;gap:5px;min-width:0}
+  .fd-foot-col h3{margin:0 0 8px;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--tx4)}
+  .fd-foot-col a{font-size:13.5px;line-height:1.35;color:var(--tx3);overflow-wrap:break-word;min-height:24px}
+  .fd-foot-col a:hover{color:var(--tx);text-decoration:none}
+  .fd-foot-app{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .fd-foot-badge{display:inline-flex;line-height:0;border-radius:9px}
+  .fd-foot-badge img{display:block;height:40px;width:auto}
+  .fd-foot-badge:hover{opacity:.88;text-decoration:none}
+  
+  .fd-foot-line{margin:26px auto 0 max(0px,calc((100% - 1200px)/2));font-size:12.5px;line-height:1.6;color:var(--tx4);max-width:90ch}
+  @media(max-width:1000px){.fd-foot-in{grid-template-columns:repeat(3,minmax(0,1fr))}}
+  
+@media(min-width:721px) and (max-width:1020px){
+    .fd-nav{display:none}
+    .fd-nav.is-open{display:flex;position:absolute;left:0;right:0;top:60px;flex-direction:column;gap:0;padding:8px;background:var(--card);border-bottom:1px solid var(--bd);z-index:110}
+    .fd-nav.is-open a{min-height:44px;display:flex;align-items:center;font-size:16px}
+    .fd-nav.is-open .fd-nav-signin{display:none}
+    .fd-burger{display:grid;place-items:center}
+  }
+  @media(max-width:720px){
+    .fd-head-in{gap:10px;height:56px}
+    .fd-mark span{display:none}
+    
+    .fd-mark{position:relative}
+    .fd-mark::after{content:"";position:absolute;inset:-9px}
+    .fd-nav{display:none}
+    .fd-nav.is-open{display:flex;position:absolute;left:0;right:0;top:56px;flex-direction:column;gap:0;padding:8px;background:var(--card);border-bottom:1px solid var(--bd);z-index:110}
+    .fd-nav.is-open a{min-height:44px;display:flex;align-items:center;font-size:16px}
+    .fd-nav.is-open .fd-nav-signin{margin-top:6px;padding-top:12px;border-top:1px solid var(--bd);color:var(--tx);font-weight:700}
+    .fd-find{max-width:none;margin-left:0;position:static;display:flex;align-items:center}
+    .fd-find-ic{position:relative;left:auto;top:auto;transform:none;flex:0 0 auto;margin-left:12px;margin-right:-30px;z-index:1}
+  .fd-find-in{flex:1 1 auto;min-width:0}
+    
+    @media(max-width:379px){.fd-find-in::placeholder{font-size:13px}}
+    @media(max-width:358px){.fd-find-ic{display:none}.fd-find-in{padding:0 8px}.fd-find-in::placeholder{font-size:12px}}
+    .fd-head-in{position:relative}
+    .fd-find-res{left:12px;right:12px;top:calc(100% - 4px)}
+    .fd-find-row{grid-template-columns:1fr auto;row-gap:2px}
+    .fd-find-sub{grid-column:1;grid-row:2}
+    .fd-find-go{grid-column:2;grid-row:1 / span 2}
+    .fd-nav.is-open{box-shadow:0 18px 40px rgba(0,0,0,.55)}
+    .fd-signin{display:none}
+    
+    .fd-head .fd-head-app{display:inline-flex;align-items:center;flex:0 0 auto;min-height:44px;padding:0;color:var(--tx3);font-size:13.5px;font-weight:600;white-space:nowrap}
+    .fd-head-app:hover{color:var(--tx);text-decoration:none}
+    .fd-head-app{position:relative}
+    .fd-head-app::after{content:"";position:absolute;inset:0 -6px}
+    .fd-burger{display:grid;place-items:center}
+    .fd-foot-in{grid-template-columns:repeat(2,minmax(0,1fr))}
+    
+    .fd-foot-col{gap:0}
+    .fd-foot-col>a{display:flex;align-items:center;min-height:36px;padding:6px 0;overflow-wrap:anywhere}
+  }
+
+  
+  
+  .hero{padding:46px 0 40px;position:relative;overflow:clip}
+  .hero-in{position:relative;z-index:2}
+  .hero-glow{position:absolute;top:16%;left:72%;width:min(560px,86vw);height:min(560px,86vw);background:radial-gradient(circle,rgba(var(--club-glow, 88, 204, 2),.16) 0%,rgba(var(--club-glow, 88, 204, 2),.05) 42%,transparent 66%);transform:translate(-50%,-50%);opacity:.56;pointer-events:none;z-index:0}
+  
+  
+  .hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,0.98fr);gap:clamp(28px,4vw,52px);align-items:center}
+  .hero-left,.hero-right{min-width:0}
+  
+  .hero-play .eyebrow{display:block;margin-bottom:8px}
+  
+  
+  @media(max-width:940px){
+    .hero-grid{grid-template-columns:1fr;gap:22px}
+    .hero-left{display:contents}
+    .hero-head{order:1}
+    .hero-right{order:2}
+    .hero-body{order:3}
+  }
+  
+  @media(max-width:560px){
+    .hero{padding-top:28px}   
+    .hero-grid{gap:14px}
+    .hero-head .crumbs{margin-bottom:8px}
+    .hero-head .kicker{margin-bottom:10px}
+    .hero .hero-head h1{font-size:34px;line-height:.95}  
+  }
+  .crumbs{font-size:13px;color:var(--tx4);margin-bottom:22px}
+  
+  
+  .crumbs a{color:var(--tx3);display:inline-flex;align-items:center;min-height:44px;padding:0}
+  .crumbs .sep{padding:0 1px}
+  .crumbs a:hover{color:#fff;text-decoration:none}
+  .crumbs .sep{color:var(--tx4);margin:0 7px}
+  
+  .llinks{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+  .llinks li{background:var(--card);border:1px solid var(--bd);border-radius:12px}
+  .llinks a{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 15px;color:var(--tx);text-decoration:none;font-weight:700;font-size:15px}
+  .llinks li:hover{border-color:var(--grn);background:var(--card2)}
+  .llinks a:focus-visible{outline:2px solid var(--grn);outline-offset:2px}
+  .llink-t{min-width:0}
+  .llink-n{flex:0 0 auto;font-size:12.5px;font-weight:600;font-variant-numeric:tabular-nums;color:var(--tx4);white-space:nowrap}
+  .llinks li>.llink-n{display:block;margin-top:-6px;padding:0 15px 12px}
+  .skip{position:absolute;left:-9999px;top:0;z-index:200;padding:12px 20px;background:var(--grn);color:var(--grn-ink);font-weight:800;border-radius:0 0 12px 0}
+  .skip:focus{left:0}
+  .kicker{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+  .badge-chip{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:32px;padding:0 10px;border-radius:10px;background:#1F2430;font-family:var(--mono);font-weight:800;font-size:13px;letter-spacing:.03em;color:#fff}
+  .badge-chip.emoji{background:rgba(255,255,255,.04);font-size:22px;padding:0 8px}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tx3)}
+  .hero h1{font-weight:800;font-size:clamp(30px,4.4vw,46px);line-height:1.05;letter-spacing:-.02em;color:#fff;margin-bottom:14px}
+  .hero-lead{font-size:clamp(16px,2vw,19px);line-height:1.55;color:var(--tx3);max-width:52ch;margin-bottom:26px}
+  .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-bottom:22px}
+  .btn-green{display:inline-flex;align-items:center;min-height:44px;gap:8px;padding:12px 22px;background:var(--grn);color:var(--grn-ink);font-weight:800;font-size:15px;border-radius:999px}
+  .btn-green:hover{text-decoration:none;filter:brightness(1.05)}
+  .hero-stat{font-size:13px;color:var(--tx4)}
+  
+  .store-badge{display:inline-flex;line-height:0;border-radius:9px}
+  .store-badge img{display:block;height:40px;width:auto}
+  .store-badge:hover{text-decoration:none;opacity:.88}
+  
+  .sec{padding:30px 0}
+  .sub{color:var(--tx3);font-size:15px;margin:-6px 0 16px;max-width:60ch}
+  
+  .appband{position:relative;max-width:760px;overflow:hidden;border-radius:12px;padding:clamp(24px,4vw,36px);background:var(--card);border:1px solid var(--bd)}
+  .appband-flame{display:none}
+  .appband-in{position:relative;max-width:34ch}
+  .appband h2{color:#fff;font-size:clamp(22px,3vw,30px);font-weight:800;letter-spacing:-.02em;line-height:1.1;margin-bottom:10px}
+  .appband p{color:var(--tx3);font-size:15px;font-weight:500;line-height:1.5;margin-bottom:18px}
+  .appband .store-badge{border-color:var(--bd2)}
+  
+  .ad-slot{max-width:760px;margin:0 auto;text-align:center}
+  .ad-slot .adsbygoogle{display:block}
+  .ad-slot:has(.adsbygoogle[data-ad-status="filled"]){margin:10px auto 26px}
+  .ad-slot:has(.adsbygoogle[data-ad-status="filled"])::before{content:"Advertisement";display:block;margin-bottom:6px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--tx4)}
+  
+  
+  .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+  
+  @media(min-width:721px){.tiles{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}}
+  .tiles-more{margin-top:10px}
+  .tiles-more>summary{list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:10px 14px;background:var(--card2);border:1px solid var(--bd);border-radius:11px;cursor:pointer;font-size:14.5px;font-weight:700;color:var(--tx2)}
+  .tiles-more>summary::-webkit-details-marker{display:none}
+  .tiles-more[open]>summary{margin-bottom:10px}
+  .tiles-more[open]>summary .ind{transform:rotate(45deg)}
+  .tiles-more>summary .ind{display:inline-block;transition:transform .18s;font-size:17px;color:var(--tx4)}
+  .tile{display:flex;align-items:center;gap:8px;padding:8px 10px;min-height:44px;background:var(--card2);border:1px solid var(--bd);border-radius:11px;transition:border-color .16s,transform .16s}
+  .tile:hover{text-decoration:none;border-color:var(--bd3);transform:translateY(-2px)}
+  .tbadge{width:26px;height:26px;flex:0 0 auto;border-radius:8px;background:#1F2430;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:10px;font-weight:800;color:#fff;letter-spacing:.02em}
+  .tbadge.emoji{background:rgba(255,255,255,.04);font-size:15px}
+  .tname{font-size:12.5px;font-weight:700;color:var(--tx);line-height:1.25;min-width:0;overflow:hidden;text-overflow:ellipsis}
+  
+  .faq{border-top:1px solid #1A1D27}
+  .faq details{border-bottom:1px solid #1A1D27}
+  .faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 2px;cursor:pointer;list-style:none;color:#fff;font-size:17px;font-weight:700}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .ind{flex:0 0 auto;font-size:24px;line-height:1;color:var(--tx3);transition:transform .2s,color .2s}
+  .faq details[open] summary .ind{color:var(--grn);transform:rotate(45deg)}
+  .faq .ans{padding:0 2px 22px;color:var(--tx3);font-size:15.5px;line-height:1.65}
+  
+  .prose p{color:#CDD3DE;font-size:16px;line-height:1.7;margin-bottom:14px;max-width:68ch}
+  .prose p a{color:var(--grn-soft)}
+  
+  .ans-list{list-style:none;padding:0;margin:0}
+  .ans-list li{border-top:1px solid #1A1D27;padding:16px 2px}
+  .ans-list li:last-child{border-bottom:1px solid #1A1D27}
+  .ans-q{margin:0 0 10px;color:#fff;font-size:16px;line-height:1.5;font-weight:600;max-width:68ch}
+  .ans-a{margin:6px 0 0;padding-left:14px;border-left:3px solid rgba(88,204,2,.45);color:#CDD3DE;font-size:15.5px;line-height:1.65;max-width:68ch}
+  .ans-a b{color:#fff}
+  .ans-more{padding:16px 2px 0;border-top:1px solid #1A1D27}
+  .ans-more summary{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid var(--bd2);border-radius:12px;color:var(--tx1);font-size:14px;font-weight:700;cursor:pointer;list-style:none}
+  .ans-more summary::-webkit-details-marker{display:none}
+  .ans-more details[open] summary{display:none}
+  .ans-more .ans-list{margin-top:0}
+  .ans-more .ans-list li:first-child{border-top:0}
+  .check-line{margin:0;color:var(--tx3);font-size:15px;line-height:1.65;max-width:68ch}
+  .check-line a{color:var(--grn);font-weight:700}
+  .stats{display:inline-block;font-size:13px;font-variant-numeric:tabular-nums;color:var(--tx3);background:var(--card2);border:1px solid var(--bd);border-radius:10px;padding:10px 14px;margin-top:6px}
+  
+  .qa-list{list-style:none;counter-reset:qa;padding:0;margin:0}
+  .qa{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 16px 14px;margin-bottom:12px}
+  .qa .q{font-weight:700;color:#fff;font-size:16px;margin-bottom:12px;line-height:1.4}
+  .qa .q::before{counter-increment:qa;content:counter(qa) ". ";color:var(--grn-soft);font-family:var(--mono)}
+  .qa-opts{display:flex;flex-direction:column;gap:8px}
+  .qa-opts .to{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:13px 14px;border-radius:13px;border:1.5px solid var(--bd);background:#0B0D13;color:var(--tx2);font:inherit;font-size:15px;font-weight:700;cursor:pointer;transition:border-color .15s,background .15s}
+  .qa-opts .to:hover:not(:disabled){border-color:#3E4150;background:var(--card2)}
+  .qa-opts .to:disabled{cursor:default}
+  .qa-opts .to.correct{border-color:rgba(88,204,2,.55);background:rgba(88,204,2,.12);color:var(--grn-soft)}
+  .qa-opts .to.wrong{border-color:rgba(255,71,71,.5);background:rgba(255,71,71,.1);color:#FF8A82}
+  .qa-opts .to.dim{opacity:.5}
+  .qa-opts .to .tl{flex:0 0 auto;width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-weight:800;font-size:12px;background:#1F2430;color:var(--tx3)}
+  .qa-opts .to.correct .tl{background:var(--grn);color:var(--grn-ink)}
+  .qa-opts .to.wrong .tl{background:var(--wrong);color:#fff}
+  .qa-opts .to .tt{flex:1}
+  .qa-opts .to .tm{font-size:16px}
+  
+  .qa-opts .to{padding:11px 13px;font-size:14px}
+  
+  .qa-done{margin-top:16px;padding:20px 18px;border-radius:16px;text-align:center;
+    border:1px solid rgba(88,204,2,.32);background:linear-gradient(160deg,rgba(88,204,2,.10) 0%,rgba(88,204,2,.02) 100%)}
+  .qa-done-h{font-family:var(--mono);font-size:30px;font-weight:800;color:var(--grn-soft);line-height:1}
+  .qa-done-s{margin:8px 0 16px;font-size:14.5px;color:var(--tx2)}
+  .qa-done-go{display:block;padding:14px 18px;border-radius:999px;background:var(--grn,var(--grn));color:var(--grn-ink);
+    font-weight:800;font-size:15.5px;text-decoration:none}
+  .qa-done-go:hover{filter:brightness(1.06)}
+  .qa-done-alt{display:inline-block;margin-top:12px;font-size:14px;font-weight:700;color:var(--tx3);text-decoration:underline}
+  
+  .qa-list .qa-why{border-top:1px dashed var(--bd);padding-top:12px;margin-top:12px;color:var(--tx3);font-size:14px;line-height:1.55}
+  .qa-list .qa-why::before{content:"✓ ";color:var(--grn-soft);font-weight:800}
+  .cta-row--stores{margin-top:14px}
+  .bq{scroll-margin-top:72px}
+  .bq-lenl{font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--tx4);margin-bottom:7px}
+  .bq-len{display:flex;gap:7px;margin-bottom:12px}
+  .bq-len button{flex:1;min-height:44px;padding:9px 6px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx3);font:inherit;font-size:13px;font-weight:700;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+  .bq-len button:hover{border-color:var(--bd3)}
+  
+  .bq-len button[aria-pressed="true"]{background:rgba(255,255,255,.05);border-color:var(--grn);color:var(--grn)}
+  
+  .bq-card{background:linear-gradient(var(--card2),var(--card));border:1px solid var(--bd2);border-radius:20px;padding:20px;position:relative;overflow:clip}
+  .bq-card::before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,var(--club,var(--grn)),var(--club-soft,var(--grn-soft)) 60%,transparent)}
+  .bq-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;min-height:24px}
+  .bq-meter{display:flex;gap:4px;flex-wrap:wrap}
+  .bq-meter i{width:15px;height:4px;border-radius:2px;background:var(--bd);transition:background .2s}
+  .bq-meter i.ok{background:var(--grn)}
+  .bq-meter i.no{background:#FF4747}
+  .bq-streak{font-family:var(--mono);font-size:11.5px;font-weight:700;color:var(--grn-ink);background:var(--amber);border-radius:6px;padding:3px 8px}
+  .bq-list{list-style:none;margin:0;padding:0}
+  
+  .bq-q{content-visibility:auto;contain-intrinsic-size:auto 420px}
+  .bq-q + .bq-q{margin-top:26px;padding-top:26px;border-top:1px solid var(--bd)}
+  
+  .bq-qn{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tx3);margin-bottom:7px}
+  .bq-qx{font-size:19px;font-weight:700;color:var(--tx);line-height:1.3;letter-spacing:-.015em;margin:0 0 15px;text-wrap:balance}
+  .bq-os{display:grid;gap:8px}
+  .bq-o{display:flex;align-items:center;gap:11px;width:100%;min-height:44px;text-align:left;padding:12px 13px;border-radius:11px;border:1px solid var(--bd);background:var(--bg2);color:var(--tx2);font:inherit;font-size:14.5px;font-weight:600;cursor:pointer;transition:transform .09s ease-out,border-color .18s,background .18s;-webkit-user-select:none;user-select:none;touch-action:manipulation}
+  .bq-o:active{border-color:var(--tx2)}
+  .bq-o:active:not(:disabled){transform:scale(.985)}
+  .bq-o:hover:not(:disabled){border-color:var(--bd3);background:var(--card2)}
+  .bq-o:disabled{cursor:default}
+  .bq-o .k{flex:0 0 auto;width:22px;height:22px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:11px;font-weight:700;background:#1B2029;color:var(--tx4)}
+  .bq-o .tt{flex:1}
+  .bq-o.ok{border-color:var(--grn);background:rgba(88,204,2,.10);color:#B6F27E}
+  .bq-o.ok .k{background:var(--grn);color:var(--grn-ink)}
+  .bq-o.no{border-color:var(--wrong);background:rgba(255,71,71,.09);color:#FF8A82}
+  .bq-o.no .k{background:var(--wrong);color:#fff}
+  .bq-o.dim{opacity:.45}
+  
+  @keyframes bqPop{0%{transform:scale(1)}60%{transform:scale(1.02)}100%{transform:scale(1)}}
+  @keyframes bqShake{20%,60%{transform:translateX(-4px)}40%,80%{transform:translateX(4px)}}
+  @keyframes bqRise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .bq-live .bq-o.ok{animation:bqPop .18s cubic-bezier(.34,1.56,.64,1)}
+  .bq-live .bq-os:has(.no) .bq-o.ok{animation-delay:.12s}
+  .bq-live .bq-o.no{animation:bqShake .26s cubic-bezier(.36,.07,.19,.97)}
+  .bq-live .bq-why{animation:bqRise .26s ease-out .14s both}
+  .bq-live .bq-res{animation:bqRise .26s ease-out both}
+  
+  .bq-live .bq-q ~ .bq-q{animation:bqRise .26s ease-out both}
+  .bq-big{font-variant-numeric:tabular-nums}
+  
+  .bq-sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+  .bq-why{margin-top:13px;border-left:2px solid var(--club,var(--grn));padding:2px 0 2px 14px;font-size:13.5px;color:var(--tx3);line-height:1.55;scroll-margin-bottom:calc(76px + var(--biq-consent-h, 0px))}
+  .bq-why b{display:block;font-family:var(--mono);font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--club-soft,var(--grn));margin-bottom:5px;font-weight:700}
+  
+  
+  .bq-next{position:sticky;bottom:calc(10px + var(--biq-consent-h, 0px));z-index:2;box-shadow:0 8px 24px rgba(0,0,0,.35);margin-top:14px;width:100%;padding:13px;border:none;border-radius:12px;background:var(--grn);color:var(--grn-ink);font:inherit;font-weight:800;font-size:15px;cursor:pointer}
+  
+  .bq-next::before{content:'';position:absolute;left:0;right:0;bottom:100%;height:34px;background:linear-gradient(to bottom,transparent,var(--bg));pointer-events:none}
+  
+  .bq-next::after{content:'';position:absolute;left:0;right:0;top:100%;height:34px;background:linear-gradient(to bottom,var(--bg) 0,var(--bg) 16px,transparent 34px);pointer-events:none}
+  .bq-next:hover{filter:brightness(1.05)}
+  .bq-res{text-align:center;padding:6px 2px;position:relative;overflow:hidden}
+  .bq-res::before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,transparent,var(--club,var(--grn)),transparent)}
+  .bq-crest{width:30px;height:30px;margin:6px auto 10px;border-radius:8px;background:var(--club,var(--grn));color:#fff;font-family:var(--mono);font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center}
+  .bq-rank{font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--tx4)}
+  .bq-big{font-family:var(--mono);font-size:clamp(50px,11vw,62px);font-weight:800;line-height:1;letter-spacing:-.04em;color:#fff;margin:6px 0 6px}
+  .bq-big small{font-size:.42em;color:var(--tx3);font-weight:700;letter-spacing:0}
+  .bq-note b{color:var(--tx);font-family:var(--mono);font-weight:700}
+  .bq-tier{display:inline-block;font-size:15px;font-weight:800;color:var(--club-ink,var(--grn-ink));background:var(--club,var(--grn));padding:5px 13px;border-radius:999px}
+  .bq-sub{font-size:13.5px;color:var(--tx4);margin-top:11px}
+  .bq-rated{font-size:12.5px;color:var(--tx4);margin-top:6px;line-height:1.4}
+  .bq-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
+  .bq-row a,.bq-row button{flex:1 1 140px;text-align:center;padding:12px;border-radius:11px;background:var(--grn);color:var(--grn-ink);font:inherit;font-weight:800;font-size:14px;border:none;cursor:pointer}
+  .bq-row a:hover{text-decoration:none;filter:brightness(1.05)}
+  .bq-row .ghost{background:transparent;border:1px solid var(--bd2);color:var(--tx3)}
+  
+  
+  .bq-row .bq-wide{flex:1 1 100%}
+  .bq-app{display:flex;align-items:center;justify-content:center;min-height:44px;margin-top:10px;font-size:13px;color:var(--tx3);text-decoration:none}
+  .bq-app:hover{color:var(--tx);text-decoration:none}
+  
+  .bq-remind{width:100%;background:none;border:0;font:inherit;font-size:13.5px;cursor:pointer;padding:0 8px;gap:8px;color:var(--tx2)}
+  .bq-remind svg{flex:0 0 auto;color:var(--grn)}
+  .bq-remind:disabled{cursor:default;opacity:.8}
+  
+  .bq-remind[hidden]{display:none}
+  .bq-note{margin:12px 0 0;font-size:12.5px;color:var(--tx4)}
+  
+  .bq-open{margin-top:16px;text-align:left}
+  .bq-open-t{font-family:var(--mono);font-size:12px;letter-spacing:.11em;text-transform:uppercase;color:var(--tx4);margin-bottom:8px}
+  .bq-open-r{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:8px 12px 8px 14px;margin-top:6px;border:1px solid var(--bd);border-radius:12px;text-decoration:none;color:var(--tx)}
+  .bq-open-r:active{background:rgba(255,255,255,.04)}
+  .bq-open-n{display:flex;flex-direction:column;min-width:0}
+  .bq-open-n b{font-size:14.5px;font-weight:700}
+  .bq-open-n i{font-style:normal;font-size:12.5px;color:var(--tx3);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  
+  .bq-open-r em{flex:0 0 auto;font-style:normal;font-size:13px;font-weight:800;color:var(--grn);background:transparent;border:1px solid currentColor;border-radius:999px;padding:5px 13px}
+  .bq-hero-sub{margin-top:7px;font-size:12.5px;color:var(--tx3)}
+  .bq-link{width:100%;background:none;border:0;font:inherit;font-size:13.5px;cursor:pointer;padding:0 8px;color:var(--tx2)}
+  .bq-o:focus-visible,.bq-len button:focus-visible,.bq-next:focus-visible,.bq-row a:focus-visible,.bq-row button:focus-visible{outline:3px solid var(--grn-soft);outline-offset:2px}
+  .bq-days{display:inline-block;margin-top:9px;padding:4px 11px;border-radius:999px;
+    background:rgba(240,169,59,.14);border:1px solid rgba(240,169,59,.4);
+    color:#F0A93B;font-size:12.5px;font-weight:700}
+  .bq-share{display:block;width:100%;margin-top:13px;padding:13px;border-radius:11px;
+    border:1px solid var(--club,var(--grn));background:transparent;color:var(--club-tx,var(--grn));
+    font:inherit;font-weight:800;font-size:14.5px;cursor:pointer;min-height:44px}
+  .bq-share:hover{background:rgba(255,255,255,.04)}
+  .bq-share:focus-visible{outline:3px solid var(--grn-soft);outline-offset:2px}
+  .bq-lenwrap{margin-top:14px}
+  .bq-daily{display:flex;align-items:center;gap:9px;margin:0 0 13px;padding:9px 12px;border-radius:11px;
+    background:linear-gradient(90deg,rgba(240,169,59,.10),transparent);border:1px solid rgba(240,169,59,.28)}
+  
+  .bq-daily[hidden]{display:none}
+  .bq-dot{width:7px;height:7px;border-radius:50%;background:#F0A93B;flex:none;box-shadow:0 0 8px rgba(240,169,59,.7)}
+  .bq-dtx{font-size:13px;color:var(--tx3);line-height:1.35}
+  .bq-dtx b{color:#F0A93B;font-weight:700}
+  @media (prefers-reduced-motion:reduce){.bq-meter i,.bq-o{transition:none}.bq-live .bq-o,.bq-live .bq-why,.bq-live .bq-res,.bq-live .bq-q ~ .bq-q{animation:none}}
+
+  
+  .hero-facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--bd);border-bottom:1px solid var(--bd);margin:16px 0 0}
+  .hero-facts .hf{padding:12px 0;border-right:1px solid var(--bd);min-width:0}
+  .hero-facts .hf:last-child{border-right:0}
+  .hero-facts .hf b{display:block;font-size:19px;font-weight:800;letter-spacing:-.01em;font-variant-numeric:tabular-nums;color:#fff;line-height:1}
+  .hero-facts .hf span{display:block;font-size:11.5px;color:var(--tx4);margin-top:5px}
+  .hero-free{margin:14px 0 0;font-size:13px;color:var(--tx4)}
+  .byline{margin:6px 0 0;max-width:600px;font-size:13px;line-height:1.5;color:var(--tx4)}
+  .byline a{color:var(--tx3);text-decoration:underline}
+  .tiles-all{margin:12px 2px 0;font-size:14.5px;font-weight:700}
+  
+  .tiles-all a{position:relative;display:inline-block;white-space:nowrap;color:var(--grn)}
+  .tiles-all a::after{content:"";position:absolute;inset:-11px 0 -10px}
+</style>
+<script defer src="/_vercel/insights/script.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Ball IQ","item":"https://balliq.app/"},{"@type":"ListItem","position":2,"name":"Quiz di Calcio","item":"https://balliq.app/it/quiz/"},{"@type":"ListItem","position":3,"name":"Quiz Juventus","item":"https://balliq.app/it/quiz/juventus/"}]}]}</script>
+
+</head>
+<body>
+<a class="fd-skip" href="#main">Vai al contenuto</a>
+<header class="fd-head"><div class="fd-w fd-head-in">
+<a class="fd-mark" href="https://balliq.app/" aria-label="Home di Ball IQ"><img src="/marketing/ball.png" alt="" width="26" height="26"><span>Ball IQ</span></a>
+<nav class="fd-nav" id="fd-nav" aria-label="Sezioni"><a href="https://balliq.app/#today">Oggi</a><a href="https://balliq.app/football-games/">Giochi di calcio</a><a href="https://balliq.app/#clubs">Squadre</a><a href="https://balliq.app/it/quiz/">Quiz</a><a href="https://balliq.app/lists/">Liste</a><a class="fd-nav-app" href="/get?src=header">Scarica l'app</a><a class="fd-nav-signin" href="https://balliq.app/play?tab=profile">Accedi</a></nav>
+<div class="fd-find" role="search"><span class="fd-find-ic"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></span><input type="search" class="fd-find-in" id="fd-find" placeholder="Cerca squadra o campionato" aria-label="Cerca squadra o campionato" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="search" autocomplete="off"><div class="fd-find-res" id="fd-find-res" role="listbox" aria-label="Squadre e campionati" hidden></div></div>
+<a class="fd-signin" href="https://balliq.app/play?tab=profile">Accedi</a>
+<a class="fd-head-app" href="/get?src=header-pill">App</a>
+<button type="button" class="fd-burger" aria-expanded="false" aria-controls="fd-nav" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div></header>
+<script>(function(){var D=[["1. FC Köln","Bundesliga","https://balliq.app/quiz/fc-koln/"],["Aberdeen","Premiership","https://balliq.app/quiz/aberdeen/"],["AC Milan","Serie A","https://balliq.app/quiz/ac-milan/"],["Ajax","Eredivisie","https://balliq.app/quiz/ajax/"],["Al Ahly","Egyptian Premier League","https://balliq.app/quiz/al-ahly/"],["Al Hilal","Saudi Pro League","https://balliq.app/quiz/al-hilal/"],["Al Nassr","Saudi Pro League","https://balliq.app/quiz/al-nassr/"],["Al-Ittihad","Saudi Pro League","https://balliq.app/quiz/al-ittihad/"],["Anderlecht","Pro League","https://balliq.app/quiz/anderlecht/"],["Arsenal","Premier League","https://balliq.app/quiz/arsenal/"],["AS Monaco","Ligue 1","https://balliq.app/quiz/monaco/"],["Aston Villa","Premier League","https://balliq.app/quiz/aston-villa/"],["Atalanta","Serie A","https://balliq.app/quiz/atalanta/"],["Athletic Bilbao","La Liga","https://balliq.app/quiz/athletic-bilbao/"],["Atlético Madrid","La Liga","https://balliq.app/quiz/atletico-madrid/"],["Atlético Mineiro","Brasileirão","https://balliq.app/quiz/atletico-mineiro/"],["Barcelona","La Liga","https://balliq.app/quiz/barcelona/"],["Basel","Swiss Super League","https://balliq.app/quiz/basel/"],["Bayer Leverkusen","Bundesliga","https://balliq.app/quiz/bayer-leverkusen/"],["Bayern Munich","Bundesliga","https://balliq.app/quiz/bayern-munich/"],["Benfica","Primeira Liga","https://balliq.app/quiz/benfica/"],["Beşiktaş","Süper Lig","https://balliq.app/quiz/besiktas/"],["Birmingham City","Championship","https://balliq.app/quiz/birmingham-city/"],["Blackburn Rovers","Championship","https://balliq.app/quiz/blackburn-rovers/"],["Boca Juniors","Primera División","https://balliq.app/quiz/boca-juniors/"],["Bodø/Glimt","Eliteserien","https://balliq.app/quiz/bodo-glimt/"],["Bologna","Serie A","https://balliq.app/quiz/bologna/"],["Bolton Wanderers","Championship","https://balliq.app/quiz/bolton-wanderers/"],["Borussia Dortmund","Bundesliga","https://balliq.app/quiz/borussia-dortmund/"],["Borussia Mönchengladbach","Bundesliga","https://balliq.app/quiz/borussia-monchengladbach/"],["Botafogo","Brasileirão","https://balliq.app/quiz/botafogo/"],["Bournemouth","Premier League","https://balliq.app/quiz/bournemouth/"],["Braga","Primeira Liga","https://balliq.app/quiz/braga/"],["Brentford","Premier League","https://balliq.app/quiz/brentford/"],["Brighton","Premier League","https://balliq.app/quiz/brighton/"],["Bristol City","Championship","https://balliq.app/quiz/bristol-city/"],["Burnley","Championship","https://balliq.app/quiz/burnley/"],["Cardiff City","Championship","https://balliq.app/quiz/cardiff-city/"],["Celta Vigo","La Liga","https://balliq.app/quiz/celta-vigo/"],["Celtic","Premiership","https://balliq.app/quiz/celtic/"],["Charlton Athletic","Championship","https://balliq.app/quiz/charlton-athletic/"],["Chelsea","Premier League","https://balliq.app/quiz/chelsea/"],["Chivas","Liga MX","https://balliq.app/quiz/chivas/"],["Club América","Liga MX","https://balliq.app/quiz/club-america/"],["Club Brugge","Pro League","https://balliq.app/quiz/club-brugge/"],["Corinthians","Brasileirão","https://balliq.app/quiz/corinthians/"],["Coventry City","Premier League","https://balliq.app/quiz/coventry/"],["Cruz Azul","Liga MX","https://balliq.app/quiz/cruz-azul/"],["Cruzeiro","Brasileirão","https://balliq.app/quiz/cruzeiro/"],["Crystal Palace","Premier League","https://balliq.app/quiz/crystal-palace/"],["Derby County","Championship","https://balliq.app/quiz/derby-county/"],["Dinamo Zagreb","HNL","https://balliq.app/quiz/dinamo-zagreb/"],["Eintracht Frankfurt","Bundesliga","https://balliq.app/quiz/eintracht-frankfurt/"],["Espanyol","La Liga","https://balliq.app/quiz/espanyol/"],["Everton","Premier League","https://balliq.app/quiz/everton/"],["FC Copenhagen","Superliga","https://balliq.app/quiz/fc-copenhagen/"],["Fenerbahçe","Süper Lig","https://balliq.app/quiz/fenerbahce/"],["Feyenoord","Eredivisie","https://balliq.app/quiz/feyenoord/"],["Fiorentina","Serie A","https://balliq.app/quiz/fiorentina/"],["Flamengo","Brasileirão","https://balliq.app/quiz/flamengo/"],["Fluminense","Brasileirão","https://balliq.app/quiz/fluminense/"],["Fulham","Premier League","https://balliq.app/quiz/fulham/"],["Galatasaray","Süper Lig","https://balliq.app/quiz/galatasaray/"],["Genoa","Serie A","https://balliq.app/quiz/genoa/"],["Grêmio","Brasileirão","https://balliq.app/quiz/gremio/"],["Hajduk Split","HNL","https://balliq.app/quiz/hajduk-split/"],["Hamburger SV","Bundesliga","https://balliq.app/quiz/hamburger-sv/"],["Hearts","Premiership","https://balliq.app/quiz/hearts/"],["Hibernian","Premiership","https://balliq.app/quiz/hibernian/"],["Hull City","Premier League","https://balliq.app/quiz/hull-city/"],["Independiente","Primera División","https://balliq.app/quiz/independiente/"],["Inter Milan","Serie A","https://balliq.app/quiz/inter-milan/"],["Internacional","Brasileirão","https://balliq.app/quiz/internacional/"],["Ipswich Town","Premier League","https://balliq.app/quiz/ipswich/"],["Juventus","Serie A","https://balliq.app/quiz/juventus/"],["LA Galaxy","MLS","https://balliq.app/quiz/la-galaxy/"],["Lazio","Serie A","https://balliq.app/quiz/lazio/"],["Leeds United","Premier League","https://balliq.app/quiz/leeds-united/"],["Leicester City","League One","https://balliq.app/quiz/leicester-city/"],["Lille","Ligue 1","https://balliq.app/quiz/lille/"],["Lincoln City","Championship","https://balliq.app/quiz/lincoln-city/"],["Liverpool","Premier League","https://balliq.app/quiz/liverpool/"],["Manchester City","Premier League","https://balliq.app/quiz/manchester-city/"],["Manchester United","Premier League","https://balliq.app/quiz/manchester-united/"],["Marseille","Ligue 1","https://balliq.app/quiz/marseille/"],["Middlesbrough","Championship","https://balliq.app/quiz/middlesbrough/"],["Millwall","Championship","https://balliq.app/quiz/millwall/"],["Monterrey","Liga MX","https://balliq.app/quiz/monterrey/"],["Napoli","Serie A","https://balliq.app/quiz/napoli/"],["Newcastle United","Premier League","https://balliq.app/quiz/newcastle/"],["Newell's Old Boys","Primera División","https://balliq.app/quiz/newells-old-boys/"],["Norwich City","Championship","https://balliq.app/quiz/norwich-city/"],["Nottingham Forest","Premier League","https://balliq.app/quiz/nottingham-forest/"],["OGC Nice","Ligue 1","https://balliq.app/quiz/ogc-nice/"],["Olympiacos","Super League Greece","https://balliq.app/quiz/olympiacos/"],["Olympique Lyonnais","Ligue 1","https://balliq.app/quiz/lyon/"],["Palmeiras","Brasileirão","https://balliq.app/quiz/palmeiras/"],["Panathinaikos","Super League Greece","https://balliq.app/quiz/panathinaikos/"],["Paris Saint-Germain","Ligue 1","https://balliq.app/quiz/psg/"],["Parma","Serie A","https://balliq.app/quiz/parma/"],["Porto","Primeira Liga","https://balliq.app/quiz/porto/"],["Portsmouth","Championship","https://balliq.app/quiz/portsmouth/"],["Preston North End","Championship","https://balliq.app/quiz/preston-north-end/"],["PSV","Eredivisie","https://balliq.app/quiz/psv/"],["Pumas UNAM","Liga MX","https://balliq.app/quiz/pumas-unam/"],["Queens Park Rangers","Championship","https://balliq.app/quiz/queens-park-rangers/"],["Racing Club","Primera División","https://balliq.app/quiz/racing-club/"],["Rangers","Premiership","https://balliq.app/quiz/rangers/"],["RB Leipzig","Bundesliga","https://balliq.app/quiz/rb-leipzig/"],["RC Lens","Ligue 1","https://balliq.app/quiz/rc-lens/"],["Real Betis","La Liga","https://balliq.app/quiz/real-betis/"],["Real Madrid","La Liga","https://balliq.app/quiz/real-madrid/"],["Real Sociedad","La Liga","https://balliq.app/quiz/real-sociedad/"],["Red Star Belgrade","Serbian SuperLiga","https://balliq.app/quiz/red-star-belgrade/"],["Rennes","Ligue 1","https://balliq.app/quiz/rennes/"],["River Plate","Primera División","https://balliq.app/quiz/river-plate/"],["Roma","Serie A","https://balliq.app/quiz/roma/"],["Rosenborg","Eliteserien","https://balliq.app/quiz/rosenborg/"],["Saint-Étienne","Ligue 2","https://balliq.app/quiz/saint-etienne/"],["San Lorenzo","Primera División","https://balliq.app/quiz/san-lorenzo/"],["Santos","Brasileirão","https://balliq.app/quiz/santos/"],["São Paulo","Brasileirão","https://balliq.app/quiz/sao-paulo/"],["SC Freiburg","Bundesliga","https://balliq.app/quiz/sc-freiburg/"],["Schalke 04","Bundesliga","https://balliq.app/quiz/schalke-04/"],["Sevilla","La Liga","https://balliq.app/quiz/sevilla/"],["Sheffield United","Championship","https://balliq.app/quiz/sheffield-united/"],["Sheffield Wednesday","League One","https://balliq.app/quiz/sheffield-wednesday/"],["Southampton","Championship","https://balliq.app/quiz/southampton/"],["Sporting CP","Primeira Liga","https://balliq.app/quiz/sporting-cp/"],["Stoke City","Championship","https://balliq.app/quiz/stoke-city/"],["Sunderland","Premier League","https://balliq.app/quiz/sunderland/"],["Swansea City","Championship","https://balliq.app/quiz/swansea-city/"],["Tigres UANL","Liga MX","https://balliq.app/quiz/tigres-uanl/"],["Torino","Serie A","https://balliq.app/quiz/torino/"],["Tottenham Hotspur","Premier League","https://balliq.app/quiz/tottenham/"],["Trabzonspor","Süper Lig","https://balliq.app/quiz/trabzonspor/"],["Union Berlin","Bundesliga","https://balliq.app/quiz/union-berlin/"],["Valencia","La Liga","https://balliq.app/quiz/valencia/"],["Vasco da Gama","Brasileirão","https://balliq.app/quiz/vasco-da-gama/"],["VfB Stuttgart","Bundesliga","https://balliq.app/quiz/vfb-stuttgart/"],["Villarreal","La Liga","https://balliq.app/quiz/villarreal/"],["Watford","Championship","https://balliq.app/quiz/watford/"],["Werder Bremen","Bundesliga","https://balliq.app/quiz/werder-bremen/"],["West Brom","Championship","https://balliq.app/quiz/west-brom/"],["West Ham","Championship","https://balliq.app/quiz/west-ham/"],["Wolves","Championship","https://balliq.app/quiz/wolves/"],["Wrexham","Championship","https://balliq.app/quiz/wrexham/"],["Zamalek","Egyptian Premier League","https://balliq.app/quiz/zamalek/"],["Premier League","Quiz sul campionato","https://balliq.app/quiz/premier-league/"],["La Liga","Quiz sul campionato","https://balliq.app/quiz/la-liga/"],["Serie A","Quiz sul campionato","https://balliq.app/quiz/serie-a/"],["Bundesliga","Quiz sul campionato","https://balliq.app/quiz/bundesliga/"],["Ligue 1","Quiz sul campionato","https://balliq.app/quiz/ligue-1/"],["Süper Lig","Quiz sul campionato","https://balliq.app/quiz/super-lig/"],["Primeira Liga","Quiz sul campionato","https://balliq.app/quiz/primeira-liga/"],["Champions League","Quiz sul campionato","https://balliq.app/quiz/champions-league/"],["World Cup","Quiz sul campionato","https://balliq.app/quiz/world-cup/"],["Euros","Quiz sul campionato","https://balliq.app/quiz/euros/"]];var i=document.getElementById('fd-find'),r=document.getElementById('fd-find-res'),n=document.getElementById('fd-nav'),b=document.querySelector('.fd-burger');if(!i||!r)return;
+
+function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+function hits(q){q=norm(q.trim());if(!q)return[];var o=[];for(var k=0;k<D.length;k++){var m=norm(D[k][0]);var rk=m.indexOf(q)===0?0:m.indexOf(q)>=0?1:-1;if(rk>=0)o.push([rk,D[k]]);}o.sort(function(a,c){return a[0]-c[0]||a[1][0].localeCompare(c[1][0]);});return o.slice(0,8).map(function(x){return x[1];});}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+/* ⚠️ THE BOX RECORDED NOTHING, on a site with 84 named funnel events. Every
+   query that comes back empty is a club somebody wanted and we do not have —
+   the only direct "demand we do not serve" signal this site can produce, and
+   we were throwing all of it away. Club packs were being picked from country
+   totals and judgement instead.
+   Recorded: the settled query and whether it matched. Nothing is sent while
+   the user is still typing — the timer restarts on every keystroke, so
+   "a", "ar", "ars" never reach the wire, only "arsenal".
+   ⚠️ IT IS A FREE TEXT BOX, so treat the value as untrusted: letters, digits,
+   spaces and hyphens only, capped at 48 characters, and never sent at all
+   under 3. That keeps an address, an email or a pasted URL out of the funnel
+   table by construction rather than by hoping. */
+var fTimer=null,fSent={};
+/* Looked up on each call, not captured: the shell's script and this one are
+   separate <script> blocks and their order is not guaranteed. */
+function fev(n,m){try{if(window.__biqShellEv)window.__biqShellEv(n,m)}catch(e){}}
+function fRecord(){
+  try{
+    var q=String(i.value||'').trim().toLowerCase().normalize('NFD')
+      .replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9 -]/g,' ').replace(/\s+/g,' ').trim().slice(0,48);
+    if(q.length<3||fSent[q])return;
+    fSent[q]=1;
+    var n=hits(i.value).length;
+    /* Two literal calls, not a ternary: the instrument register can only name
+       an event it can read as a string, and a ternary logged both of these as
+       "dynamic" — a row you cannot query by name is a row you do not have. */
+    if(n)fev('find-hit',{q:q,n:n});else fev('find-miss',{q:q});
+  }catch(e){}
+}
+function render(){if(fTimer)clearTimeout(fTimer);fTimer=setTimeout(fRecord,1100);var h=hits(i.value);if(!i.value.trim()){r.hidden=true;r.innerHTML='';return;}r.hidden=false;r.innerHTML=h.length?h.map(function(x){return'<a role="option" class="fd-find-row" href="'+esc(x[2])+'"><span class="fd-find-n">'+esc(x[0])+'</span><span class="fd-find-sub">'+esc(x[1])+'</span><span class="fd-find-go">Gioca</span></a>';}).join(''):'<div class="fd-find-empty">Non abbiamo ancora nulla su \u201c'+esc(i.value.trim())+'\u201d . <a href="https://balliq.app/#clubs">Vedi tutte le squadre</a></div>';}
+i.addEventListener('input',render);i.addEventListener('focus',render);i.addEventListener('blur',function(){setTimeout(function(){r.hidden=true;},150);});
+i.addEventListener('keydown',function(e){if(e.key==='Enter'){var h=hits(i.value);if(h[0])location.href=h[0][2];}if(e.key==='Escape'){i.value='';r.hidden=true;}});
+if(b&&n){var bp=b.querySelector('path');function setM(o){n.classList.toggle('is-open',o);b.setAttribute('aria-expanded',o?'true':'false');if(bp)bp.setAttribute('d',o?'M6 6l12 12M18 6L6 18':'M4 7h16M4 12h16M4 17h16');}
+b.addEventListener('click',function(){setM(!n.classList.contains('is-open'));});
+n.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a'))setM(false);});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')setM(false);});
+window.addEventListener('hashchange',function(){setM(false);});
+document.addEventListener('click',function(e){if(n.classList.contains('is-open')&&!n.contains(e.target)&&!b.contains(e.target)){e.preventDefault();e.stopPropagation();setM(false);}},true);}
+})();</script>
+<main id="main">
+<section class="hero">
+<div class="hero-grid">
+<div class="hero-left"><div class="hero-head"><nav class="crumbs" aria-label="Breadcrumb"><a href="https://balliq.app/">Ball IQ</a><span class="sep" aria-hidden="true">›</span><a href="https://balliq.app/it/quiz/">Quiz di Calcio</a><span class="sep" aria-hidden="true">›</span><span>Quiz Juventus</span></nav>
+<div class="kicker"><span class="badge-chip" style="background:#000000;color:#ffffff;border:1px solid rgba(255,255,255,.16)">JUV</span><span class="eyebrow">Quiz di club</span></div>
+<h1>Quiz Juventus</h1></div>
+<div class="hero-body"><p class="hero-lead">Quiz sulla Juventus gratuito, con risposte spiegate: Platini, Del Piero, i 102 punti di Conte, la Champions League 1996 e la dinastia dei nove Scudetti.</p>
+<div class="cta-row cta-row--stores"><a class="store-badge mini" href="https://apps.apple.com/app/id6775975961" rel="noopener" target="_blank">
+<img src="/badges/app-store.svg" alt="Download on the App Store" width="120" height="40" loading="lazy">
+</a>
+<a class="store-badge mini" href="https://play.google.com/store/apps/details?id=app.balliq" rel="noopener" target="_blank">
+<img src="/badges/google-play.png" alt="Get it on Google Play" width="134" height="40" loading="lazy">
+</a></div>
+<p class="hero-stat">Gratis · Domande sulla Juve con risposte spiegate · senza registrazione</p></div></div>
+<div class="hero-right"><section class="taster" id="taster" aria-labelledby="taster-h">
+<div class="eyebrow">Prova gratis · Senza registrazione</div>
+<h2 id="taster-h">Quanto conosci davvero la Juve?</h2>
+<section class="bq" id="quiz" data-total="10" data-name="Juventus" data-tiers="Di passaggio|Tifoso occasionale|Abbonato|Casa e trasferta|Storico del club|Leggenda del club" data-store="https://balliq.app/get" data-play="https://balliq.app/play" data-more="0" data-badge="JUV" data-slug="juventus" data-kind="club" data-color="#000000" data-face="SerieA" data-lang="it" data-i18n="{&quot;question&quot;:&quot;Domanda&quot;,&quot;of&quot;:&quot;di&quot;,&quot;next&quot;:&quot;Avanti →&quot;,&quot;seeResult&quot;:&quot;Vedi il tuo risultato →&quot;,&quot;srCorrect&quot;:&quot;Giusto. &quot;,&quot;srWrong&quot;:&quot;Sbagliato. La risposta è &quot;,&quot;ariaCorrect&quot;:&quot;Risposta giusta: &quot;,&quot;ariaWrong&quot;:&quot;La tua risposta, sbagliata: &quot;,&quot;why&quot;:&quot;Perché&quot;,&quot;streakWord&quot;:&quot;di fila&quot;,&quot;yourIq&quot;:&quot;Il tuo Ball IQ {name}&quot;,&quot;right&quot;:&quot;{sc} su {n} giuste · {pct}% · miglior serie {best}&quot;,&quot;daysRow&quot;:&quot;{d} giorni di fila&quot;,&quot;keepGoing&quot;:&quot;Continua — altre {more} →&quot;,&quot;playAgain&quot;:&quot;Gioca ancora&quot;,&quot;share&quot;:&quot;Condividi il tuo Ball IQ {name}&quot;,&quot;allDone&quot;:&quot;Erano tutte le domande su {name} che abbiamo qui — domani in un nuovo ordine.&quot;,&quot;ratedLine&quot;:&quot;Le domande medie e difficili valgono di più — lo stesso calcolo della tua carta Ball IQ nell’app.&quot;,&quot;appLine&quot;:&quot;Anche nell’app — serie, promemoria e 1v1 dal vivo →&quot;,&quot;openTitle&quot;:&quot;Ancora aperti oggi&quot;,&quot;openPlay&quot;:&quot;Gioca&quot;,&quot;openFootle&quot;:&quot;Indovina il calciatore in sei tentativi&quot;,&quot;openTrail&quot;:&quot;Riconosci il giocatore dai suoi club&quot;,&quot;openMystery&quot;:&quot;Trova il calciatore segreto&quot;,&quot;heroPlay&quot;:&quot;Gioca al {game} di oggi →&quot;,&quot;heroNew&quot;:&quot;nuovo ogni giorno&quot;,&quot;namePrompt&quot;:&quot;Aggiungere il tuo nome alla card del punteggio? (facoltativo)&quot;,&quot;copied&quot;:&quot;Copiato ✓&quot;,&quot;copyPrompt&quot;:&quot;Copia il tuo punteggio&quot;,&quot;shareTxt&quot;:&quot;Il mio Ball IQ {name} è {iq} — {tier} ({sc}/{n}). Battilo.&quot;,&quot;quizTitle&quot;:&quot;Quiz {name}&quot;,&quot;lenLabel&quot;:&quot;Cambia la lunghezza&quot;,&quot;fullSet&quot;:&quot;Tutte&quot;,&quot;quick&quot;:&quot;{n} veloci&quot;,&quot;standard&quot;:&quot;{n} standard&quot;,&quot;todaySet&quot;:&quot;Il set {name} di oggi&quot;,&quot;freshOrder&quot;:&quot; · {date} — un ordine nuovo ogni giorno&quot;,&quot;yourStreak&quot;:&quot;La tua serie&quot;,&quot;dayOk&quot;:&quot;giorno {n} ✓&quot;,&quot;dayKeep&quot;:&quot;giorno {n} — non fermarti&quot;,&quot;youPlayed&quot;:&quot;Hai giocato&quot;,&quot;earlier&quot;:&quot;prima oggi {sc} su {n}, IQ {iq}&quot;,&quot;diff_easy&quot;:&quot;facile&quot;,&quot;diff_medium&quot;:&quot;media&quot;,&quot;diff_hard&quot;:&quot;difficile&quot;,&quot;tiers&quot;:[&quot;Di passaggio&quot;,&quot;Tifoso occasionale&quot;,&quot;Abbonato&quot;,&quot;Casa e trasferta&quot;,&quot;Storico del club&quot;,&quot;Leggenda del club&quot;]}">
+<div class="bq-head"><p class="bq-daily" hidden><span class="bq-dot" aria-hidden="true"></span><span class="bq-dtx"></span></p>
+<div class="bq-card">
+<div class="bq-top"><div class="bq-meter" aria-hidden="true"></div><span class="bq-streak" hidden></span></div>
+<ol class="bq-list">
+<li class="bq-q" data-a="1">
+<p class="bq-qn">Domanda</p>
+<p class="bq-qx">In quale città del Nord Italia ha sede la Juventus?</p>
+<div class="bq-os"><button class="bq-o" type="button" data-i="0"><span class="k">A</span><span class="tt">Milano</span></button><button class="bq-o" type="button" data-i="1"><span class="k">B</span><span class="tt">Torino</span></button><button class="bq-o" type="button" data-i="2"><span class="k">C</span><span class="tt">Bologna</span></button><button class="bq-o" type="button" data-i="3"><span class="k">D</span><span class="tt">Genova</span></button></div>
+<p class="bq-sr" role="status" aria-live="polite"></p>
+<div class="bq-why"><b>Perché</b>La Juventus ha sede a Torino dalla fondazione e condivide la città con i rivali del Torino.</div>
+<button class="bq-next" type="button" hidden>Avanti →</button>
+</li>
+<li class="bq-q" data-a="0">
+<p class="bq-qn">Domanda</p>
+<p class="bq-qx">Le iconiche strisce bianconere furono copiate da un club inglese, dopo che le maglie rosa originali continuavano a stingersi in lavanderia. Da quale club?</p>
+<div class="bq-os"><button class="bq-o" type="button" data-i="0"><span class="k">A</span><span class="tt">Notts County</span></button><button class="bq-o" type="button" data-i="1"><span class="k">B</span><span class="tt">West Bromwich Albion</span></button><button class="bq-o" type="button" data-i="2"><span class="k">C</span><span class="tt">Newcastle United</span></button><button class="bq-o" type="button" data-i="3"><span class="k">D</span><span class="tt">Fulham</span></button></div>
+<p class="bq-sr" role="status" aria-live="polite"></p>
+<div class="bq-why"><b>Perché</b>Un inglese del club, Tom Savage, si fece spedire da un conoscente un set di maglie del Notts County — il più antico club professionistico del mondo — intorno al 1903, e le strisce rimasero.</div>
+<button class="bq-next" type="button" hidden>Avanti →</button>
+</li>
+<li class="bq-q" data-a="0">
+<p class="bq-qn">Domanda</p>
+<p class="bq-qx">Il soprannome «La Vecchia Signora» contiene un’ironia di fondo. Quale?</p>
+<div class="bq-os"><button class="bq-o" type="button" data-i="0"><span class="k">A</span><span class="tt">In latino «Juventus» significa letteralmente «gioventù»</span></button><button class="bq-o" type="button" data-i="1"><span class="k">B</span><span class="tt">È il più giovane fra i grandi club italiani</span></button><button class="bq-o" type="button" data-i="2"><span class="k">C</span><span class="tt">Fu fondato da un gruppo di operai torinesi</span></button><button class="bq-o" type="button" data-i="3"><span class="k">D</span><span class="tt">Il primo presidente aveva più di settant’anni</span></button></div>
+<p class="bq-sr" role="status" aria-live="polite"></p>
+<div class="bq-why"><b>Perché</b>«Juventus» in latino vuol dire gioventù: un club che porta il nome dei giovani è diventato affettuosamente la Vecchia Signora, soprannome che di solito si fa risalire alla metà degli anni Trenta, quando i campioni della squadra non erano più giovanissimi.</div>
+<button class="bq-next" type="button" hidden>Avanti →</button>
+</li>
+<li class="bq-q" data-a="3">
+<p class="bq-qn">Domanda</p>
+<p class="bq-qx">Quale regista della Juventus vinse tre Palloni d’Oro consecutivi nel 1983, 1984 e 1985?</p>
+<div class="bq-os"><button class="bq-o" type="button" data-i="0"><span class="k">A</span><span class="tt">Zinedine Zidane</span></button><button class="bq-o" type="button" data-i="1"><span class="k">B</span><span class="tt">Roberto Baggio</span></button><button class="bq-o" type="button" data-i="2"><span class="k">C</span><span class="tt">Pavel Nedvěd</span></button><button class="bq-o" type="button" data-i="3"><span class="k">D</span><span class="tt">Michel Platini</span></button></div>
+<p class="bq-sr" role="status" aria-live="polite"></p>
+<div class="bq-why"><b>Perché</b>Il tris di Platini, vinto interamente da giocatore della Juventus, ne fece il calciatore dominante in Europa a metà anni Ottanta.</div>
+<button class="bq-next" type="button" hidden>Avanti →</button>
+</li>
+<li class="bq-q" data-a="0">
+<p class="bq-qn">Domanda</p>
+<p class="bq-qx">Roberto Baggio, stella bianconera dei primi anni Novanta, aveva un soprannome poetico legato alla pettinatura e alla fede buddhista. Quale?</p>
+<div class="bq-os"><button class="bq-o" type="button" data-i="0"><span class="k">A</span><span class="tt">Il Divin Codino</span></button><button class="bq-o" type="button" data-i="1"><span class="k">B</span><span class="tt">Il Pinturicchio</span></button><button class="bq-o" type="button" data-i="2"><span class="k">C</span><span class="tt">Re Leone</span></button><button class="bq-o" type="button" data-i="3"><span class="k">D</span><span class="tt">Il Fenomeno</span></button></div>
+<p class="bq-sr" role="status" aria-live="polite"></p>
+<div class="bq-why"><b>Perché</b>«Il Divin Codino» univa il taglio di capelli e la devozione quasi religiosa che ispirava; «Il Pinturicchio» era invece il soprannome di Del Piero.</div>
+<button class="bq-next" type="button" hidden>Avanti →</button>
+</li>
+<li class="bq-q" data-a="3">
+<p class="bq-qn">Domanda</p>
+<p class="bq-qx">La Juventus vinse la Champions League 1996 contro l’Ajax ai rigori, a Roma. Quale portiere fu l’eroe, parando due tiri dal dischetto?</p>
+<div class="bq-os"><button class="bq-o" type="button" data-i="0"><span class="k">A</span><span class="tt">Edwin van der Sar</span></button><button class="bq-o" type="button" data-i="1"><span class="k">B</span><span class="tt">Gianluigi Buffon</span></button><button class="bq-o" type="button" data-i="2"><span class="k">C</span><span class="tt">Stefano Tacconi</span></button><button class="bq-o" type="button" data-i="3"><span class="k">D</span><span class="tt">Angelo Peruzzi</span></button></div>
+<p class="bq-sr" role="status" aria-live="polite"></p>
+<div class="bq-why"><b>Perché</b>Peruzzi respinse i tiri di Davids e Silooy, e Vladimir Jugović trasformò il rigore decisivo che diede alla Juve il secondo — e finora ultimo — titolo di campione d’Europa.</div>
+<button class="bq-next" type="button" hidden>Avanti →</button>
+</li>
+<li class="bq-q" data-a="1">
+<p class="bq-qn">Domanda</p>
+<p class="bq-qx">A fine anni Novanta un futuro Galactico del Real Madrid brillò alla Juventus con Marcello Lippi, prima di un trasferimento record. Chi?</p>
+<div class="bq-os"><button class="bq-o" type="button" data-i="0"><span class="k">A</span><span class="tt">Ronaldo</span></button><button class="bq-o" type="button" data-i="1"><span class="k">B</span><span class="tt">Zinedine Zidane</span></button><button class="bq-o" type="button" data-i="2"><span class="k">C</span><span class="tt">Roberto Carlos</span></button><button class="bq-o" type="button" data-i="3"><span class="k">D</span><span class="tt">Luís Figo</span></button></div>
+<p class="bq-sr" role="status" aria-live="polite"></p>
+<div class="bq-why"><b>Perché</b>Zidane vinse due Scudetti a Torino prima del trasferimento record mondiale al Real Madrid nel 2001, dove un anno dopo segnò quella famosa volée in finale di Champions.</div>
+<button class="bq-next" type="button" hidden>Avanti →</button>
+</li>
+<li class="bq-q" data-a="3">
+<p class="bq-qn">Domanda</p>
+<p class="bq-qx">Nel <span style="white-space:nowrap">2013-14</span> la Juventus di Antonio Conte stabilì un record di Serie A che resiste ancora. Quale?</p>
+<div class="bq-os"><button class="bq-o" type="button" data-i="0"><span class="k">A</span><span class="tt">100 gol e zero subiti in casa</span></button><button class="bq-o" type="button" data-i="1"><span class="k">B</span><span class="tt">Vincere tutte le trasferte</span></button><button class="bq-o" type="button" data-i="2"><span class="k">C</span><span class="tt">Una stagione da imbattuti senza pareggi</span></button><button class="bq-o" type="button" data-i="3"><span class="k">D</span><span class="tt">102 punti in una sola stagione</span></button></div>
+<p class="bq-sr" role="status" aria-live="polite"></p>
+<div class="bq-why"><b>Perché</b>I 102 punti (33 vittorie su 38) superarono il precedente primato dell’Inter di 97; quell’estate Conte sorprese tutti dimettendosi.</div>
+<button class="bq-next" type="button" hidden>Avanti →</button>
+</li>
+<li class="bq-q" data-a="3">
+<p class="bq-qn">Domanda</p>
+<p class="bq-qx">La rivalità della Juventus con quale club non cittadino è conosciuta come «Derby d’Italia»?</p>
+<div class="bq-os"><button class="bq-o" type="button" data-i="0"><span class="k">A</span><span class="tt">Roma</span></button><button class="bq-o" type="button" data-i="1"><span class="k">B</span><span class="tt">Torino</span></button><button class="bq-o" type="button" data-i="2"><span class="k">C</span><span class="tt">Milan</span></button><button class="bq-o" type="button" data-i="3"><span class="k">D</span><span class="tt">Inter</span></button></div>
+<p class="bq-sr" role="status" aria-live="polite"></p>
+<div class="bq-why"><b>Perché</b>Il giornalista Gianni Brera coniò «Derby d’Italia» per Juventus-Inter, all’epoca le uniche due squadre mai retrocesse (prima della penalizzazione bianconera del 2006).</div>
+<button class="bq-next" type="button" hidden>Avanti →</button>
+</li>
+<li class="bq-q" data-a="3">
+<p class="bq-qn">Domanda</p>
+<p class="bq-qx">Gianluigi Buffon ha passato gran parte della carriera come portiere e capitano della Juventus, ma un trofeo importante gli è sempre sfuggito lì. Quale?</p>
+<div class="bq-os"><button class="bq-o" type="button" data-i="0"><span class="k">A</span><span class="tt">Il premio di miglior portiere italiano</span></button><button class="bq-o" type="button" data-i="1"><span class="k">B</span><span class="tt">Lo Scudetto</span></button><button class="bq-o" type="button" data-i="2"><span class="k">C</span><span class="tt">La Coppa Italia</span></button><button class="bq-o" type="button" data-i="3"><span class="k">D</span><span class="tt">La Champions League</span></button></div>
+<p class="bq-sr" role="status" aria-live="polite"></p>
+<div class="bq-why"><b>Perché</b>Buffon raggiunse la finale di Champions con la Juve nel 2003, 2015 e 2017 — perdendole tutte e tre — e si ritirò senza l’unico trofeo di club che desiderava di più.</div>
+<button class="bq-next" type="button" hidden>Avanti →</button>
+</li>
+</ol>
+</div></div>
+<div class="bq-res bq-card" hidden></div>
+<div class="bq-lenwrap" hidden></div>
+<script>(function(){
+var root=document.querySelector('.bq[data-total]');if(!root)return;
+var list=root.querySelector('.bq-list');if(!list)return;
+var qs=[].slice.call(list.querySelectorAll('.bq-q'));if(!qs.length)return;
+var total=qs.length,name=root.getAttribute('data-name')||'this club';
+/* Strings. English lives HERE, inline, as the default of every T() call; a
+   localised page (es/de/nl/fr/it/pt/tr/id) ships its table in data-i18n and
+   the engine reads it once. A missing key falls back to English rather than
+   to a blank label. fmt() fills {placeholders}. See scripts/seo/bq-i18n.mjs. */
+var I18N={};try{I18N=JSON.parse(root.getAttribute('data-i18n')||'{}')||{}}catch(e){I18N={}}
+function T(k,d){return I18N[k]!=null?I18N[k]:d}
+function fmt(t,v){return String(t).replace(/\{(\w+)\}/g,function(m,k){return v[k]!=null?v[k]:m})}
+function diffLabel(d){return d?T('diff_'+String(d).toLowerCase(),d):''}
+/* ⚠️ MUST SIT ABOVE the tiers line: it reads I18N.tiers. The first cut declared I18N
+   forty lines lower and every club page's engine died at boot with
+   "Cannot read properties of undefined (reading 'tiers')" — caught on the
+   local build, never shipped. bq-engine-boot.test.js now boots the engine. */
+var tiers=(root.getAttribute('data-tiers')||'').split('|');if(I18N.tiers&&I18N.tiers.length===6)tiers=I18N.tiers;
+/* data-store is still emitted on the section (the taster on the same page
+   reads its own copy) — this engine simply no longer needs it: the result
+   card's third link now points at /footle, not the App Store. */
+var more=+(root.getAttribute('data-more')||0),badge=root.getAttribute('data-badge')||'';
+var play=root.getAttribute('data-play')||'/play';
+var cslug=root.getAttribute('data-slug')||'',ccol=root.getAttribute('data-color')||'';
+/* DAILY MODE (2026-09-05). data-daily carries the puzzle's YYYY-MM-DD and turns
+   this widget into the Daily 7 on the served /daily-football-quiz/ page: the
+   rows given are the whole round, there is no length picker, no club streak,
+   no club RPC, and the finish writes the APP's own record (biq_daily_<date>,
+   the key the homepage Today card and the app's history read) so a web finish
+   counts as done everywhere. Events keep their shape but wear a daily- prefix
+   so the club numbers stay clean. */
+var daily=root.getAttribute('data-daily')||'';
+var bqStoreHref=root.getAttribute('data-store')||'/get';
+var BANDS=[0,25,45,65,85,100];
+/* ⚠️ THE PAGE'S IQ IS THE APP'S IQ (2026-09-09). This mapped the percentage
+   to six fixed numbers (46…99) that meant nothing in the app. The app's card
+   is difficulty-weighted accuracy — a correct answer is worth 1.0 easy /
+   1.1 medium / 1.2 hard, a miss 0, the rating is 100 × the mean — so the
+   page now says the same number for the same round, and the finish card
+   says so. The six fan tiers stay banded on the plain percentage: they are
+   localised copy, not the rating. rows carry data-diff from the build. */
+var MULT={easy:1.0,medium:1.1,hard:1.2};
+function grade(sc,n,rows){var pct=n?Math.round(sc/n*100):0,i=0;for(var g=0;g<BANDS.length;g++){if(pct>=BANDS[g])i=g}
+if(pct>=100)i=BANDS.length-1;var iq;
+if(rows&&rows.length){var s=0,k;for(k=0;k<rows.length;k++){var d=String((rows[k].el&&rows[k].el.getAttribute('data-diff'))||'medium').toLowerCase();s+=rows[k].got===1?(MULT[d]||1.1):0}
+iq=Math.max(40,Math.min(99,Math.round(100*s/rows.length)))}else{iq=[46,54,63,74,88,99][i]}
+return{iq:iq,tier:tiers[i]||'Fan',pct:pct}}
+/* ── TODAY'S SET ──────────────────────────────────────────────────────────
+   The page ships every question server-rendered in a fixed difficulty arc, and
+   that must not change: it is the crawlable text, and it is what a reader with
+   JS off gets. What changes is the ORDER a human plays them in.
+   WHY: 94.6% of sessions view exactly one page, so 95% of our visitors will
+   never see the app, the hub, or another club. A reason to come back has to
+   live on THIS page or it does not exist — and a page that is byte-identical
+   on every visit offers none. Re-deriving the order per day turns 86 static
+   URLs into 86 recurring ones at the cost of a few hundred bytes.
+   HOW: xorshift32 seeded on (club name, day number), then the build's
+   difficulty arc re-applied so the set still opens easy — momentum matters
+   more than novelty on question one.
+   ⚠️ Integer bitwise only. This is the same algorithm as seededShuffle in
+   src/lib/quiz.js, for the same reason: a Math.sin-seeded sort differs between
+   JavaScriptCore and V8 on 137 of 3000 values, which once handed iOS and
+   Android players different questions on the same date. */
+function bqhash(s){var h=2166136261,i;for(i=0;i<s.length;i++){h^=s.charCodeAt(i);h=(h*16777619)>>>0}return h>>>0}
+function bqday(){var d=new Date();return Math.floor(Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())/864e5)}
+/* ── RETURN STREAK ────────────────────────────────────────────────────────
+   Lever 1 gives a returning reader a fresh set. Nothing told them it was
+   fresh, or gave them a reason to care that it was. A streak does: it is the
+   whole engine behind Footle, which is our most-played mode, and it works for
+   the 95% who will never create an account because it is one localStorage key
+   and nothing else.
+   GLOBAL, not per club. A reader who plays Liverpool today and Arsenal
+   tomorrow has kept a habit; a per-club streak would call that a miss and
+   reset them to zero for doing exactly what we want.
+   Advances once per day, on a genuine finish only — landing on the page is
+   not a play. Every storage call is wrapped: Safari private mode throws on
+   setItem, and a thrown streak must never take the quiz down with it. */
+var BQ_SKEY='biq.quiz.streak';
+function readStreak(){try{var v=JSON.parse(localStorage.getItem(BQ_SKEY)||'null');
+return (v&&typeof v.n==='number'&&typeof v.d==='number')?v:null}catch(e){return null}}
+function bumpStreak(){var t=bqday(),c=readStreak();
+if(c&&c.d===t)return c.n;
+var n=(c&&c.d===t-1)?c.n+1:1;
+try{localStorage.setItem(BQ_SKEY,JSON.stringify({n:n,d:t}))}catch(e){}
+return n}
+function bqshuf(arr,seed){var s=seed>>>0,a=arr.slice(),i,j,t;
+function r(){s^=s<<13;s^=s>>17;s^=s<<5;return (s>>>0)/4294967296}
+for(i=a.length-1;i>0;i--){j=Math.floor(r()*(i+1));t=a[i];a[i]=a[j];a[j]=t}return a}
+function bqarc(a){
+var by={easy:[],medium:[],hard:[]},out=[],i,k;
+for(i=0;i<a.length;i++){var d=a[i].getAttribute('data-diff');(by[d]||by.medium).push(a[i])}
+var want=function(n){return n<2?'easy':['medium','medium','hard'][(n-2)%3]};
+var ord={easy:['easy','medium','hard'],medium:['medium','easy','hard'],hard:['hard','medium','easy']};
+for(i=0;i<a.length;i++){var o=ord[want(i)],r=null;
+for(k=0;k<3;k++){if(by[o[k]].length){r=by[o[k]].shift();break}}
+if(!r)break;out.push(r)}
+return out}
+qs=bqarc(bqshuf(qs,(bqhash(name)^(bqday()*2654435761))>>>0));
+for(var dz=0;dz<qs.length;dz++)list.appendChild(qs[dz]);
+var run=[],at=0,off=0,served=0,sc=0,streak=0,best=0,rounds=0,started=0,len=Math.min(10,total);
+var head=root.querySelector('.bq-head'),meter=root.querySelector('.bq-meter'),sbadge=root.querySelector('.bq-streak');
+var res=root.querySelector('.bq-res');
+var lenwrap=root.querySelector('.bq-lenwrap');
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+/* Until 2026-08-13 this engine emitted NOTHING. Clarity was loaded on all 302
+   pages and the club quiz — the thing 60% of our traffic actually arrives for —
+   fired zero events, so "does anyone finish a quiz" was unanswerable. That is
+   how the result screen shipped for two months built around a guess.
+   ev() is deliberately total: if clarity is absent (blocked, or the native
+   bundle where the loader is guarded off) every call is a no-op, so this adds
+   no requests and no native exposure. */
+/* bqev now writes to BOTH sinks, and this is not a nicety.
+   Until 2026-08-21 these pages reported ONLY into Clarity. That was already
+   half-blind (Clarity's export API returns only its own auto-detected smart
+   events, so a query for clubq-play comes back empty). Then Clarity became
+   consent-gated in Europe on the same day — so for every European visitor who
+   declines, the surface carrying roughly 39 percent of all play went
+   completely dark. funnel_events is first-party and consent-exempt, so it
+   keeps working regardless of the answer, which is exactly why the honest
+   design gates the third party and owns the number.
+   The visitor id deliberately reuses the app's biq_vid key, so a visitor who
+   plays a club page and then opens the app is ONE journey rather than two
+   strangers. That crossing is a question nobody has been able to answer.
+   Synthetic traffic is refused, matching loopEvent in App.jsx. On 2026-08-21
+   the Playwright suite put 767 fake rows into funnel_events in three hours
+   against a real DAU of 13 to 17, because localhost reads the production
+   Supabase credentials. Robots must not vote. */
+function bqSynthetic(){try{
+if(navigator.webdriver===true)return true;
+var h=location.hostname;
+// [::1] is IPv6 localhost, which vite preview and Safari's own localhost
+// resolution both use. It was missing here while the other five gates in the
+// repo had it, so local play on the club pages — the surface carrying the
+// most traffic — was writing real rows.
+// NOTE: no backticks anywhere in this file. It is inlined into a JS template
+// literal, and one backtick takes out three test suites.
+return h==='localhost'||h==='127.0.0.1'||h==='[::1]';
+}catch(e){return false}}
+function bqVid(){try{
+var v=localStorage.getItem('biq_vid');
+if(!v){v=(window.crypto&&window.crypto.randomUUID)?window.crypto.randomUUID():null;
+if(!v)return null;localStorage.setItem('biq_vid',v)}
+return (v&&v.length===36)?v:null;
+}catch(e){return null}}
+/* ⚠️ EVERY ROW USED TO SAY {"surface":"club-page"} AND NOTHING ELSE.
+   Checked the distinct set on 2026-08-23: ONE value across all 258 rows, with
+   the club slug null on every one — while data-slug sits in the very element
+   this function's own siblings already read (see cslug at :1066). So the only
+   funnel that reaches anybody could not answer which of 140 pages converts,
+   could not compare Liverpool against Wrexham, and could not tell the English
+   pages from the localised ones — the split that matters most, since /es/
+   River Plate is measured at 134 clicks against 8 for its English twin.
+   Every page-level question about this surface was unanswerable by
+   construction, and the answer was one line away the whole time. */
+function bqev(n,x){
+if(bqSynthetic())return;
+if(daily)n=n.replace(/^clubq-/,'daily-web-');
+try{if(window.clarity)window.clarity('event',n)}catch(e){}
+/* ⚠️ 'club-page' USED TO MEAN "any page with this widget on it". Four other
+   page classes embed the same engine — listicles, the /football-quiz/ hub,
+   the "this week" pages, player/nation pages — and every one of them stamped
+   club-page. Measured 2026-09-07: ONE label across 3,398 rows and 73 slugs
+   in 30 days, more slugs than there are club pages. So "club completions"
+   was the widget's completions, and the front door's club ordering leaned on
+   it. Every widget carries data-kind since 2026-09-07 (club / player / nation
+   / category / list); the surface is derived from it, and club-page is now
+   the FALLBACK for a cached page that predates the attribute — not the default
+   for everything. Rows before this shipped keep the old meaning; the cutoff
+   is recorded in docs/FUNNEL.md. */
+var kind=(root&&root.getAttribute('data-kind'))||'';
+var meta={surface:daily?'daily-page':((kind&&kind!=='unknown')?kind+'-page':'club-page')};
+if(kind)meta.kind=kind;
+try{
+  var r=document.querySelector('[data-slug]');
+  var s=r&&r.getAttribute('data-slug');if(s)meta.slug=s;
+  /* Language identifies the localised layer without needing a second flag:
+     the English pages are lang="en", the 42 localised ones carry their own. */
+  var lg=document.documentElement.getAttribute('lang');if(lg)meta.lang=lg;
+}catch(e){}
+if(x)for(var xk in x){if(Object.prototype.hasOwnProperty.call(x,xk))meta[xk]=x[xk]}
+try{if(window.biqTrack)window.biqTrack(n,meta)}catch(e){}
+try{fetch(BQ_SB+'/rest/v1/rpc/record_funnel_event',{method:'POST',keepalive:true,
+headers:{'content-type':'application/json','apikey':BQ_PK,'authorization':'Bearer '+BQ_PK},
+body:JSON.stringify({p_event:n,p_meta:meta,p_visitor:bqVid()})}).catch(function(){})}catch(e){}}
+/* SHARED ON PURPOSE, so the Football Grid does not grow a writer of its own.
+   The grid ships on 76 club pages and every one of them already carries this
+   engine (verified at build: 76 of 76), so it can borrow this function and
+   inherit bqSynthetic(), bqVid() and the slug/lang/surface meta rather than
+   restate them. That matters because defect class (a) in the instrument
+   register is exactly this: a guard applied to one writer and not its sibling
+   in the same surface, which is how club_quiz_results wrote ungated for three
+   weeks while bqev() beside it was clean. Two writers can drift; one cannot.
+   NOTE: no backticks in this file -- it is inlined into a template literal. */
+window.__bqev=bqev;
+function tag(k,v){try{if(window.clarity)window.clarity('set',k,String(v))}catch(e){}}
+/* ── OWNING THE MEASUREMENT ──────────────────────────────────────────────────
+   Clarity RECORDS these rounds but will not report them by name: custom API
+   events aggregate into an unnamed "Other" bucket, so the score distribution
+   that gates lever 4 is unreadable. Verified 2026-08-14 that this is not our
+   bug — the loader is present, the emit code is correct, 12 clubq- occurrences
+   are in the shipped HTML, and 9 distinct events sits well under Clarity's cap
+   of 20. It is their reporting model, not our instrumentation.
+
+   So we record it ourselves. One row per FINISHED round, correct/total split by
+   DIFFICULTY BAND — which is precisely the lever-4 question: if questions
+   labelled "hard" are answered right at roughly the "medium" rate, the label is
+   wrong. Band-level rather than per-question because these pages render
+   data-diff but carry no stable question id, and the band split already
+   answers it.
+
+   NO PERSONAL DATA. No user id, no session id, no free text. A row says
+   "someone finished a Liverpool round, 7 of 10, hard 1 of 3" and is not
+   joinable to a person. The table grants anon NOTHING — prod's standing
+   invariant is zero anon table grants and this keeps it. The only way in is
+   log_club_quiz(), SECURITY DEFINER with silent throttles, the same pattern the
+   anonymous question-reporter has used since launch.
+
+   The key below is the PUBLISHABLE key, already public in the app bundle. It
+   carries no privilege beyond calling that one function.
+
+   ⚠️ The slug is whatever /quiz/<slug>/ holds, so this also captures player and
+   category quizzes, not only clubs. That is deliberate — more of the same
+   question — but it means the "club" column is really "page slug".
+
+   NOTE FOR EDITORS: this whole block lives inside a template literal. A
+   backtick, or a dollar sign immediately followed by a brace, terminates or
+   interpolates the string — and every backslash is consumed before it reaches
+   the page. Both bit me writing this: a backticked word killed the build, and
+   an escaped-slash regex would have emitted as a line comment, silently
+   disabling the beacon. The slug is parsed with split() to avoid backslashes
+   entirely. Prefer plain words over punctuation in here.
+
+   keepalive:true so a result screen that gets closed still reports. Totally
+   failure-tolerant: any throw and the quiz carries on unaffected. */
+var BQ_SB='https://blcisypmngimqkwxrrdm.supabase.co';
+var BQ_PK='sb_publishable_FluGERu-3n3KSIlgM37Jbg_P0KhDsiR';
+/* The web-push public key. Empty on a local build (.env.local has none), so
+   the reminder offer below stays inert there and appears only on Vercel. */
+var BQ_VK='BLL3MY-5aGz_7iCfnUy6GWk8F0vsfrVYFHnADYFSm_bU2ofnKHqcN9NdxiIDUg9x8n2x1S1jnnRabnAo8TIJpJA';
+/* ⚠️ THE SAME GATE AS bqev(), AND IT WAS MISSING HERE FOR THREE WEEKS.
+   bqSynthetic() sits at :141 and was called from exactly one place, bqev()
+   :162 -- while this function, invoked from the SAME finish() a few lines
+   later, wrote club_quiz_results with no check at all. That table is not
+   decoration: the front door orders its club list by these counts
+   (src/marketing/FrontDoor.jsx), and the thin-pack question trade is argued
+   from them. On 2026-08-29 one visitor put 46 rows on Arsenal in 92 seconds,
+   identical 1/10 each time -- about 6% of that club's month.
+   ⚠️ AND IT IS NOT ENOUGH. bqSynthetic() refuses navigator.webdriver and
+   localhost; a crawler's headless Chrome is neither, so this closes our OWN
+   e2e and dev traffic and nothing more. Do not read this line as "the table
+   is clean now". The server-side caps in v1_5_club_quiz_results.sql are
+   volume-only and have no notion of a robot. */
+/* ── THE ROUND FOLLOWS THEM INTO THE APP (2026-09-09) ──────────────────────
+   The page and the app now compute the same number (see grade), but the app
+   never SAW a club round: an Arsenal fan could play here every day and open
+   /play to an empty Premier League face. This queues the round's answers in
+   the shape the app's own writer takes, on the same origin; the app drains
+   the queue through recordAnswers() on its next boot.
+   ⚠️ ONE WRITER, DELIBERATELY. The engine does NOT compute a rating or touch
+   biq_stats — duplicating recordAnswers here in vanilla JS is exactly the
+   drift this file has been bitten by before. It writes answers; the app
+   scores them. data-face is emitted at build time from the same generated
+   map the app routes with, so the page cannot claim a league the card would
+   not (a club whose league has no face ships no data-face and queues
+   nothing). Capped, and dropped silently on any storage failure. */
+var QKEY='biq_pending_rounds';
+function queueForApp(rows){try{
+var face=root.getAttribute('data-face');if(!face)return;
+var q=[];try{q=JSON.parse(localStorage.getItem(QKEY)||'[]')||[]}catch(e){q=[]}
+if(!q.length&&!Array.isArray(q))q=[];
+for(var i=0;i<rows.length;i++){
+var d=String((rows[i].el&&rows[i].el.getAttribute('data-diff'))||'medium').toLowerCase();
+if(d!=='easy'&&d!=='hard')d='medium';
+q.push({cat:face,diff:d,isCorrect:rows[i].got===1,web:1})}
+/* 400 answers is forty rounds; a queue longer than that is a tab left open,
+   not a player, and the oldest answers are the least worth carrying. */
+if(q.length>400)q=q.slice(q.length-400);
+localStorage.setItem(QKEY,JSON.stringify(q))
+}catch(e){}}
+
+function logRound(score,rows,rnds){try{
+if(bqSynthetic())return;
+/* ⚠️ READ WHAT THE PAGE DECLARES, DO NOT PARSE ITS PATH (v2_0, 2026-09-07).
+   The old gate was seg[0]!=='quiz'||!seg[1], and it had two faults at once.
+   It let in five different page classes under one column — the club column was really
+   "page slug", so clubs, players, nations and categories all filed as if they
+   were clubs, and "893 club completions across 66 packs" was every /quiz/ slug
+   rather than the 719 across 53 that are actually clubs.
+   And it silently excluded the whole localised layer: /es/quiz/river-plate/
+   has seg[0]==='es', so it returned before the fetch and no localised club
+   play has EVER reached this table — while bqev tagged the same finish
+   surface:'club-page'. /es/ River Plate is measured at 134 clicks against 8
+   for its English twin.
+   Reading data-slug also excludes the right pages for free: /lists/, the
+   /football-quiz/ hub and the this-week pages render this widget with no slug,
+   so they return here and do not start writing. */
+var r=document.querySelector('[data-slug]');
+var s=r&&r.getAttribute('data-slug');
+if(!s)return;
+var k=r.getAttribute('data-kind')||'unknown';
+var lg=(document.documentElement.getAttribute('lang')||'en').slice(0,2);
+var b={easy:[0,0],medium:[0,0],hard:[0,0]},i,d;
+for(i=0;i<rows.length;i++){d=String(rows[i].el.getAttribute('data-diff')||'medium').toLowerCase();if(!b[d])d='medium';b[d][1]++;if(rows[i].got===1)b[d][0]++}
+fetch(BQ_SB+'/rest/v1/rpc/log_club_quiz',{method:'POST',keepalive:true,
+headers:{'content-type':'application/json','apikey':BQ_PK,'authorization':'Bearer '+BQ_PK},
+body:JSON.stringify({p_club:s,p_kind:k,p_lang:lg,p_total:rows.length,p_correct:score,p_rounds:rnds,
+p_easy_c:b.easy[0],p_easy_t:b.easy[1],p_med_c:b.medium[0],p_med_t:b.medium[1],
+p_hard_c:b.hard[0],p_hard_t:b.hard[1]})}).catch(function(){})
+}catch(e){}}
+function paintMeter(){if(!meter)return;var h='';for(var i=0;i<run.length;i++){var st=run[i].got;h+='<i class="'+(st===1?'ok':st===0?'no':'')+'"></i>'}meter.innerHTML=h}
+function show(){
+for(var i=0;i<qs.length;i++)qs[i].hidden=true;
+if(at>=run.length){return finish()}
+var q=run[at].el;q.hidden=false;
+var n=q.querySelector('.bq-qn');if(n)n.textContent=T('question','Question')+' '+(at+1)+' '+T('of','of')+' '+run.length+(q.getAttribute('data-diff')?' · '+diffLabel(q.getAttribute('data-diff')):'');
+if(sbadge)sbadge.hidden=streak<2,sbadge.textContent='▲ '+streak+' '+T('streakWord','streak');
+paintMeter()}
+function answer(q,rec,k){
+var a=+q.getAttribute('data-a'),os=q.querySelectorAll('.bq-o');
+for(var b=0;b<os.length;b++){os[b].disabled=true;
+if(b===a){os[b].className='bq-o ok';os[b].setAttribute('aria-label',T('ariaCorrect','Correct answer: ')+os[b].querySelector('.tt').textContent);var kc=os[b].querySelector('.k');if(kc)kc.textContent='✓'}
+else if(b===k){os[b].className='bq-o no';os[b].setAttribute('aria-label',T('ariaWrong','Your answer, incorrect: ')+os[b].querySelector('.tt').textContent);var kw=os[b].querySelector('.k');if(kw)kw.textContent='✗'}
+else os[b].className='bq-o dim'}
+/* WCAG 1.4.1 + 4.1.3 on the busiest game surface in the product. Right and
+   wrong used to be carried by colour ALONE — the letter chip still read "A"
+   and "D" after answering, and under deuteranopia the two chip backgrounds
+   simulate to #B4B41C vs #9D9D3A, a luminance ratio of 1.30. Effectively the
+   same olive, i.e. no signal at all for roughly 1 in 12 male football fans,
+   which is a costly slice of THIS audience specifically. The chip now becomes
+   a tick or a cross, so the glyph carries the meaning and the colour merely
+   reinforces it. The live region is the screen-reader half: nothing announced
+   the outcome at all, so a blind player pressed a button and heard silence. */
+var lr=q.querySelector('.bq-sr');
+if(lr)lr.textContent=(k===a?T('srCorrect','Correct. '):T('srWrong','Incorrect. The answer is '))+os[a].querySelector('.tt').textContent+'.';
+var w=q.querySelector('.bq-why');if(w)w.hidden=false;
+/* ⚠️ THE EXPLANATION USED TO OPEN BELOW THE FOLD. Measured live 2026-09-05 at
+   375x812: after tapping option A on question 1, .bq-why began at y=852 (the
+   viewport ends at 812) and "Next question" ended at 1024 — 212px out of
+   view, worse than the 18px clip the 09-03 critique measured. The WHY is the
+   product's differentiator and the button is already the most dead-clicked
+   element on these pages; both were invisible at the moment they mattered.
+   Two fixes, one here, one in CSS: .bq-next is position:sticky so it is
+   always reachable, and the explanation scrolls into view ONLY when it is
+   below the fold — block:'nearest' moves the page the minimum distance, and
+   .bq-why's scroll-margin-bottom keeps it clear of the sticky button.
+   'instant', not 'auto', for reduced motion: the site sets
+   html{scroll-behavior:smooth}, and 'auto' defers to that CSS — so 'auto'
+   would still animate for exactly the people who asked it not to. Never
+   scroll when it is already visible: a page that jumps under a finger that
+   just tapped is the other failure. */
+if(w){try{var wr=w.getBoundingClientRect();
+/* 64px was tuned with no consent bar; the bar is 172-192px tall and .bq-next now
+   rides above it (its bottom reads --biq-consent-h), so the clearance must too. */
+var ch=parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--biq-consent-h'))||0;
+if(wr.bottom>window.innerHeight-64-ch){var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+w.scrollIntoView({block:'nearest',behavior:rm?'instant':'smooth'})}}catch(e){}}
+/* Fired once per round, on the first answer. The gap between clubq-start and
+   clubq-play is the honest engagement number: started the quiz vs actually
+   answered something. */
+if(at===0&&rec.got===-1)bqev('clubq-play');
+if(k===a){sc++;streak++;if(streak>best)best=streak;rec.got=1}else{streak=0;rec.got=0}
+if(sbadge)sbadge.hidden=streak<2,sbadge.textContent='▲ '+streak+' '+T('streakWord','streak');
+paintMeter();
+var nx=q.querySelector('.bq-next');if(nx){nx.hidden=false;nx.textContent=(at+1>=run.length)?T('seeResult','See your result →'):T('next','Next question →')}}
+/* ── STILL OPEN TODAY (2026-10-05) ──────────────────────────────────────────
+   The Footle and Trail results list the day's other games; this finish did
+   not. Measured 4 Oct: a club-page lander comes back 2.6% of the time, a
+   daily-game lander about 10%, and the Daily 7 finish offered no route to any
+   other game at all (product walkthrough, shot j4a-05). So a finisher is now
+   shown the dailies they have NOT played today. Done-state is read the way
+   the front door reads it (FrontDoor.jsx): Footle and Trail by status, Mystery
+   by a won or given-up record, Daily 7 by its key. Local date, like the games.
+   skip lists what never to offer: the game just finished, and Daily 7 on a
+   translated page (its questions are English; the other three are names).
+   max caps the rows: two on a club card, so the app line under it stays
+   near the result (that line's position is a measured 4x on store taps). */
+function openList(skip){
+var d=new Date(),k=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+function rd(key){try{var r=localStorage.getItem(key+k);return r?JSON.parse(r):null}catch(e){return null}}
+function fin(p){return !!(p&&(p.status==='won'||p.status==='lost'))}
+var m=rd('biq_mystery_');
+var all=[['footle','Footle',T('openFootle','Guess the footballer in six'),'/footle',fin(rd('biq_wordle_'))],
+['daily','Daily 7','Today\u2019s seven questions','/daily-football-quiz/',!!rd('biq_daily_')],
+['trail','Transfer Trail',T('openTrail','Name the player from his clubs'),'/transfer-trail/',fin(rd('biq_trail_'))],
+['mystery','Mystery Player',T('openMystery','Find the secret footballer'),'/mystery-player/',!!(m&&(m.won||m.gaveUp))]];
+return all.filter(function(g){return !g[4]&&skip.indexOf(g[0])<0})}
+/* The first daily still open today, for the finish card's one green button
+   (2026-10-17). Same order and same done-checks as the rows below it. */
+function heroDaily(skip){var r=openList(skip);return r.length?r[0]:null}
+function openToday(skip,max){
+var all=openList(skip);
+var rows='',n=0;for(var i=0;i<all.length;i++){var g=all[i];if(n>=max)continue;n++;
+rows+='<a class="bq-open-r" href="'+g[3]+'" data-open="'+g[0]+'"><span class="bq-open-n"><b>'+g[1]+'</b><i>'+esc(g[2])+'</i></span><em>'+esc(T('openPlay','Play'))+'</em></a>'}
+return rows?'<div class="bq-open"><div class="bq-open-t">'+esc(T('openTitle','Still open today'))+'</div>'+rows+'</div>':''}
+function wireOpen(){var os=res.querySelectorAll('[data-open]');for(var i=0;i<os.length;i++)(function(el){el.addEventListener('click',function(){bqev('clubq-open-next',{to:el.getAttribute('data-open'),hero:el.hasAttribute('data-hero')?1:0})})})(os[i])}
+function dailyLabel(){var p=daily.split('-');var d=new Date(+p[0],+p[1]-1,+p[2]);return d.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long'})}
+/* The Daily 7 result. One primary (share: a score everyone can compare is
+   the whole point of the same seven), the explained answers one tap away,
+   the app once, the clock to the next seven. fresh=true is a finish just
+   made: it writes the record; a reload or a second visit renders from it. */
+function dailyCard(score,n,fresh){
+var G=grade(score,n);var url=location.origin+'/daily-football-quiz/';
+if(fresh){try{localStorage.setItem('biq_daily_'+daily,JSON.stringify({score:score,wrongAnswers:[],allAnswers:[],web:1}))}catch(e){}}
+res.innerHTML='<div class="bq-rank">'+(fresh?'Your Daily 7':'You played today\u2019s Daily 7')+'</div><div class="bq-big">'+score+'<small>/'+n+'</small></div>'
++'<span class="bq-tier">'+esc(G.tier)+'</span>'
++'<div class="bq-sub">'+esc(dailyLabel())+' \u00b7 the same seven for everyone</div>'
++'<div class="bq-row"><button class="bq-go bq-wide" type="button" data-share="1">Share your score</button></div>'
++'<a class="bq-share" href="/daily-football-quiz/answers/">Why each answer is right \u2192</a>'
++openToday(['daily'],3)
++'<p class="bq-note">A new seven at midnight \u2014 in <b class="bq-cd"></b>.</p>'
++'<a class="bq-app" href="'+bqStoreHref+'?src=daily-finish">Also in the app \u2014 streaks, reminders and live 1v1 \u2192</a>';
+res.hidden=false;if(head)head.hidden=true;if(lenwrap)lenwrap.hidden=true;wireOpen();
+var cd=res.querySelector('.bq-cd');
+function tick(){var now=new Date(),t=new Date(now);t.setDate(t.getDate()+1);t.setHours(0,0,0,0);var ms=t-now,h=Math.floor(ms/3600000),m=Math.floor(ms%3600000/60000),sec=Math.floor(ms%60000/1000);
+if(cd)cd.textContent=(h<10?'0':'')+h+':'+(m<10?'0':'')+m+':'+(sec<10?'0':'')+sec}
+tick();setInterval(tick,1000);
+var sh=res.querySelector('[data-share]');if(sh)sh.addEventListener('click',function(){bqev('clubq-share');
+var txt='Daily 7 \u00b7 '+dailyLabel()+' \u00b7 '+score+'/'+n+' \u2014 the same seven for everyone. Beat that.';
+if(navigator.share){navigator.share({title:'Daily 7',text:txt,url:url})['catch'](function(){})}
+else if(navigator.clipboard){navigator.clipboard.writeText(txt+' '+url).then(function(){sh.textContent='Copied \u2014 paste it anywhere'},function(){})}});
+var outs=res.querySelectorAll('a[href]');for(var oi=0;oi<outs.length;oi++)(function(el){el.addEventListener('click',function(){var h=el.getAttribute('href');bqev(h.indexOf('/answers')>=0?'clubq-out-answers':'clubq-out-store')})})(outs[oi]);
+}
+function finish(){
+rounds++;var G=grade(sc,run.length,run);
+bqev('clubq-finish');tag('clubq-rounds',rounds);
+if(daily){dailyCard(sc,run.length,true);return}
+var sday=bumpStreak();tag('clubq-streak',sday);if(sday>=2)bqev('clubq-returned');tag('clubq-score',G.pct>=85?'85+':G.pct>=65?'65-84':G.pct>=45?'45-64':'under-45');
+logRound(sc,run,rounds);
+queueForApp(run);
+/* ⚠️ THE PRIMARY ACTION MUST KEEP THEM ON THIS PAGE — but NOT for the reason
+   originally written here, which was wrong.
+
+   The original claim: "488 of 516 sessions viewed exactly ONE page — 94.6% …
+   nobody navigates onward, ever." Re-measured 2026-08-14 and that figure is
+   substantially an instrumentation artifact. Clarity starts a NEW session on
+   the club-page → /play navigation: 60 of 202 single-page sessions (30%) carry
+   an INTERNAL balliq.app referrer, and sampled recordings show /play sessions
+   whose referrerUrl is /quiz/cruyff/ and /quiz/atletico-madrid/, each logged as
+   pagesCount:1. Someone who reads a club page and then opens the app is counted
+   as TWO one-page sessions. Per journey, onward navigation is roughly 40%.
+
+   The DECISION still stands, on better evidence. Session recordings show
+   6m40s/94 clicks and 13m18s/57 clicks on /quiz/cruyff/, both playing multiple
+   rounds and using the length picker. People stay because staying is good, not
+   because leaving is impossible — so keep the staying action primary, and stop
+   treating the app crossing as a rounding error.
+   So the club page IS the product for almost every visitor, and the old result
+   screen was built for the other 5%: the green primary button was "Play the
+   full quiz", which NAVIGATES AWAY, while "Keep going" — the one action that
+   works where the reader already is — was secondary and capped at two rounds
+   before being swapped for an app-store link.
+   Inverted. While questions remain, keeping going is the primary action and the
+   cap is gone; a reader who wants a third round should get one. The full-quiz
+   link stays, demoted. The app link only appears once we have actually run out
+   of questions, which is the first moment it is a genuine next step rather than
+   an interruption. */
+served=off+run.length;var hasMore=total>served;
+/* ⚠️ THE APP LINK NOW SHOWS ON EVERY FINISHED ROUND, not only once the club's
+   questions run out. The old gate was a deliberate call — hold the app link
+   back until it is "a genuine next step rather than an interruption" — but
+   measurement on 2026-08-22 showed what it cost: the median club carries 40
+   hint-bearing questions against a 10-question round, 68 of 88 clubs need
+   three or more rounds, and only 2 could be exhausted in one sitting. So the
+   link was not weak, it was unreachable: clubq-out-store recorded ZERO clicks
+   because it had rendered to essentially nobody.
+   The intent survives intact. Finishing a round is itself the proof of
+   interest the gate was waiting for, and "Keep going" remains the primary
+   action, so staying on the page is still what the layout pushes hardest.
+   Ordering is deliberate: stay here, then play on the web, then install. */
+/* ⚠️ THREE DESTINATIONS, THREE WEIGHTS — and they used to be two greens.
+   Rendered, the old row put "Keep going" and "Get the app" in the SAME green
+   at the SAME size, diagonally opposite in a 2x2 grid, with the club-coloured
+   "Play the full quiz" as the loudest thing on the card. The stated ordering
+   here has always been "stay here, then play on the web, then install", and
+   the markup said so — but the paint did not. A reader who has decided the
+   green button means "more questions here" does not read a second, identical
+   green button as a different place.
+   That is not a theory: clubq-out-store recorded ZERO clicks in 30 days
+   against 107 finishers, while clubq-out-play (the visually distinct red one)
+   got 16. The link was not unpersuasive, it was camouflaged — the same defect
+   as the Stadiums "A…" chip, an affordance whose appearance contradicts it.
+   Now: Keep going is full width and unmistakably primary, the web-app cross
+   keeps the club colour, and the store link gets its own quiet treatment so it
+   reads as a third thing rather than a second copy of the first. */
+/* ⚠️ THE DAILY DOOR — this slot's third redesign, and the first one that
+   points somewhere we own. Audited 2026-08-31: of every visitor who has ever
+   finished a club quiz, the number whose first app-side event came on a LATER
+   day is zero, all time. The site and the daily games are one product joined by
+   nothing, and this is the highest-intent moment on the static surface — they
+   just answered ten questions about their club and are still here.
+   It replaces the store link, which recorded ZERO clicks across two different
+   treatments and 200+ finishers: first camouflaged as a second green button,
+   then quietened into a third thing. Both read as "leave and install", which is
+   the largest possible ask at the smallest possible moment. /footle is one tap,
+   needs no account, and is the loop that actually retains (66.9% of players who
+   ever play come back on another day).
+   ⚠️ METHOD NOTE for whoever reads the number: this is the same slot that has
+   twice produced a zero, so a zero here cannot cleanly separate "wrong offer"
+   from "dead slot". A NON-zero is the informative result. The fair comparator
+   is clubq-out-play in the row above — 30 of 208 finishers ≈ 14%. */
+/* ⚠️ THE DAILY DOOR, FOURTH TREATMENT (2026-09-04). The third one — a grey
+   sentence of a link, "Today's Football Wordle — a new one at midnight →" —
+   recorded ZERO clubq-out-daily clicks against 262 finishers in 30 days. The
+   same defect as the two store links before it: an affordance whose look
+   says "footnote". This slot is the single most valuable pixel on the site
+   (the club page IS the product for ~90% of visitors, 10 of 637 come back on
+   another day, and Footle is the loop that retains), so the door is now a
+   THING: a card with a board picture, a name and a green Play — outside
+   .bq-row so it inherits none of the row's button paint. The click still
+   lands on clubq-out-daily (destination match below), so the number is
+   comparable with the zero it replaces. */
+/* 2026-09-05: ONE primary. The row used to carry "Keep going" (green) AND a
+   club-coloured "Play the full <club> quiz" that navigated to /play?club=…,
+   and on the last batch the /play link WAS the primary. Two problems the
+   critique measured: the red/club button out-shouted the green one on the
+   card, and its verb told a reader who had just finished ten questions that
+   the quiz they did was not the "full" one. With Alex's 2026-09-05 decision
+   to retire the web /play game routes, that destination is also the wrong
+   product: this page IS the club quiz. So: Keep going while there is more,
+   Play again when there is not, and the app gets one quiet line at the foot
+   of the card — a destination, not a competitor. */
+/* ── TODAY'S DAILY TAKES THE GREEN (2026-10-17) ─────────────────────────────
+   Club finishers who tapped into a daily came back on a later day 16.7% of
+   the time (8 of 48, finishers 19 Sep to 15 Oct); those who did not, 3.6%
+   (27 of 744). Only 6% took that step while it was one green pill among
+   five. So the first daily still open today is the one solid button, Keep
+   going is the club-coloured outline under it, and Share is a quiet line.
+   With every daily done, Keep going takes the green back. English pages, or
+   a page whose strings carry heroPlay, since the label names the game. */
+var oskip=/^en/.test(root.getAttribute('data-lang')||'en')?[]:['daily'];
+var hero=(/^en/.test(root.getAttribute('data-lang')||'en')||I18N.heroPlay!=null)?heroDaily(oskip):null;
+var moreTx=hasMore?esc(fmt(T('keepGoing','Keep going — {more} more →'),{more:total-served+more})):esc(T('playAgain','Play again'));
+var cont=hero
+?'<a class="bq-go bq-wide" href="'+hero[3]+'" data-open="'+hero[0]+'" data-hero="1">'+esc(fmt(T('heroPlay','Play today\u2019s {game} \u2192'),{game:hero[1]}))+'</a>'
+:(hasMore?'<a class="bq-go bq-wide" href="#quiz" data-more="1">'+moreTx+'</a>':'<button class="bq-go bq-wide" data-again="1">'+moreTx+'</button>');
+var heroSub=hero?'<div class="bq-hero-sub">'+esc(hero[2])+' \u00b7 '+esc(T('heroNew','new every day'))+'</div>':'';
+var stay=hero?(hasMore?'<a class="bq-share" href="#quiz" data-more="1">'+moreTx+'</a>':'<button class="bq-share" data-again="1">'+moreTx+'</button>'):'';
+var bqStore=root.getAttribute('data-store')||'/get';
+/* ── THE APP DOOR (2026-09-11) ─────────────────────────────────────────────
+   MEASURED, THEN MOVED. This slot held the daily-Footle offer and took ZERO
+   clicks from 488 finishers across TWO treatments — a grey link (0/262) and
+   then a full card (0/228) — while a quiet store line at the FOOT of the card
+   took 17 of 228, 7.5%. The slot was never the problem; the offer was.
+   Meanwhile club-page → app fell 15.4% → 9.2% (z≈2.1, p≈0.04) when the /play
+   door was retired on 09-04, while on-page replay rose 2.3% → 14.0%. Alex's
+   call, 2026-09-11: a finisher is worth more as an install than as a replay,
+   because a replay returns nobody — club-page readers are anonymous visitors
+   no notification can reach, and this door is the only path from the page to
+   a player who comes back.
+   ⚠️ STILL NOT GREEN AND STILL OUTSIDE .bq-row. The single primary
+   (2026-09-05) is "Keep going"/"Play again"; this is a card BELOW it, never a
+   second button beside it — that pairing is the exact thing 09-05 fixed.
+   ⚠️ THE COPY MUST NOT PROMISE THE RATING TRANSFERS. queueForApp() writes
+   biq_pending_rounds to localStorage ON THE SAME ORIGIN, so a round follows a
+   reader into the WEB app and cannot follow one into a freshly installed
+   native app. Offer what is true of the app itself, not of this round. */
+/* ── THE APP LINE IS BACK (2026-10-04) ─────────────────────────────────────
+   The card above replaced a quiet line at the foot of this result, and the
+   line won. Measured on clubq-out-store per distinct finisher: the quiet line
+   (09-05 → 09-11) 16 of 191 = 8.4%; the card (09-11 → 10-04) 15 of 714 =
+   2.1%. Four times fewer installs taps, every week since, while the card was
+   meant to raise them. A boxed promo under a result reads as an ad; a line
+   of text at the foot reads as part of the result. Same href, same src, so
+   the series stays comparable. */
+/* ── THE REMINDER LINE (2026-10-04) ────────────────────────────────────────
+   Club pages carry most first visits and the worst return rate on the site:
+   of 1,257 visitors whose first page since 09-07 was a club page, 2.5% ever
+   came back, against 6-20% for visitors who started on a daily puzzle page.
+   A club-page reader has no account, so the only thing that can bring them
+   back tomorrow is a notification, and this screen never offered one. The
+   7pm Footle reminder for signed-out browsers already exists (v2_5,
+   subscribe_web_push + web_push_outbox); this line is a second door into it.
+   Quiet, below the result like the app line, because a boxed promo here was
+   measured to lose (see above). Shown only where push can work: never in an
+   iOS Safari tab (no PushManager), never after a denial, never twice. */
+function remindOk(){try{
+return BQ_VK.length>40&&BQ_VK.indexOf('__')<0&&('Notification' in window)&&('serviceWorker' in navigator)
+&&('PushManager' in window)&&Notification.permission!=='denied'&&!localStorage.getItem('biq_web_remind_endpoint')&&!!bqVid();
+}catch(e){return false}}
+function b64key(k){var pad='===='.slice((k.length%4)||4);var raw=atob((k+pad).replace(/-/g,'+').replace(/_/g,'/'));
+var out=new Uint8Array(raw.length);for(var i=0;i<raw.length;i++)out[i]=raw.charCodeAt(i);return out}
+/* English pages only, for now: the reminder that arrives is written in English
+   and names English games, so offering it under a Spanish or Turkish quiz would
+   promise one thing and deliver another. Open it per language when the push
+   copy is translated (docs/TODO.md). */
+function remindLang(){return /^en/.test(root.getAttribute('data-lang')||'en')}
+function remindLine(){return remindLang()&&remindOk()?'<button class="bq-app bq-remind" type="button" data-remind="1"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span>'+esc(T('remind','Remind me to play tomorrow at 7pm'))+'</span></button>':''}
+function wireRemind(box){var btn=box.querySelector('[data-remind]');if(!btn)return;
+btn.addEventListener('click',function(){
+bqev('clubq-remind-tap');btn.disabled=true;
+function done(t){btn.textContent=t}
+function fail(why){bqev('clubq-remind-fail',{reason:String(why).slice(0,60)});btn.disabled=false;done(T('remindFail','That did not work. Tap to try again'))}
+var reg;
+Notification.requestPermission().then(function(p){
+if(p!=='granted'){bqev(p==='denied'?'clubq-remind-denied':'clubq-remind-dismissed');if(p==='denied')btn.hidden=true;else btn.disabled=false;throw 'skip'}
+return navigator.serviceWorker.getRegistration('/')}).then(function(r){return r||navigator.serviceWorker.register('/sw.js')})
+.then(function(r){reg=r;return navigator.serviceWorker.ready}).then(function(){return reg.pushManager.getSubscription()})
+/* A subscription made under a DIFFERENT VAPID key cannot be pushed to by this
+   server; reusing it would report success and never deliver. Same rule as
+   enableVisitorPush() in src/lib/webpushVisitor.js: drop it and subscribe afresh. */
+.then(function(sub){if(!sub)return null;var k=sub.options&&sub.options.applicationServerKey,want=b64key(BQ_VK),same=!!k;
+if(k){var u=new Uint8Array(k);if(u.length!==want.length)same=false;else for(var i=0;i<u.length;i++){if(u[i]!==want[i]){same=false;break}}}
+return same?sub:sub.unsubscribe().then(function(){return null})})
+.then(function(sub){return sub||reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64key(BQ_VK)})})
+.then(function(sub){var j=sub.toJSON();
+return fetch(BQ_SB+'/rest/v1/rpc/subscribe_web_push',{method:'POST',
+headers:{'content-type':'application/json','apikey':BQ_PK,'authorization':'Bearer '+BQ_PK},
+body:JSON.stringify({p_visitor:bqVid(),p_subscription:j,p_endpoint:j.endpoint,p_tz:-new Date().getTimezoneOffset(),p_hour:19})})
+.then(function(rr){if(!rr.ok)throw 'rpc-'+rr.status;
+try{localStorage.setItem('biq_web_remind_endpoint',j.endpoint)}catch(e){}
+bqev('clubq-remind-on');done(T('remindOn','Done. See you tomorrow evening'))})})
+['catch'](function(e){if(e==='skip')return;fail((e&&(e.name||e.message))||e)})})}
+var appLine='<a class="bq-app" href="'+bqStore+'?src=clubq-finish">'+esc(T('appLine','Also in the app \u2014 streaks, reminders and live 1v1 \u2192'))+'</a>';
+res.innerHTML=(badge?'<div class="bq-crest">'+esc(badge)+'</div>':'')+'<div class="bq-rank">'+esc(fmt(T('yourIq','Your {name} IQ'),{name:name}))+'</div><div class="bq-big">'+G.iq+'</div>'
++'<span class="bq-tier">'+esc(G.tier)+'</span>'
++'<div class="bq-sub">'+esc(fmt(T('right','{sc} of {n} right · {pct}% · best streak {best}'),{sc:sc,n:run.length,pct:G.pct,best:best}))+'</div>'
+/* THE BRIDGE (2026-09-09): the page and the app now say the same number, and
+   this line says so. It is the first thing on the static surface that the
+   app can honour — the app keeps this as the club's league rating. */
++'<div class="bq-rated">'+esc(T('ratedLine','Medium and hard questions count for more \u2014 the same maths as your Ball IQ card in the app.'))+'</div>'
++(sday>=2?'<div class="bq-days">'+esc(fmt(T('daysRow','{d} days in a row'),{d:sday}))+'</div>':'')
++'<div class="bq-row">'+cont+'</div>'+heroSub+stay
+/* Share sits BELOW the green row, not above it. Keeping the reader on the page
+   is still the primary action (that decision came from the 94.6% single-page
+   measurement); share is the authority lever and gets full width and the club's
+   colour, but it does not outrank staying. */
++'<button class="'+(hero?'bq-app bq-link':'bq-share')+'" data-share="1">'+esc(fmt(T('share','Share your {name} IQ'),{name:name}))+'</button>'
++(!hasMore?'<p class="bq-note">'+esc(fmt(T('allDone','That is every {name} question we have here \u2014 a fresh order tomorrow.'),{name:name}))+'</p>':'')
++openToday(hero?oskip.concat([hero[0]]):oskip,hero?1:2)
++remindLine()+appLine;wireOpen();
+/* Remember today's result so a reload does not erase it. The critique's
+   returning player finished, refreshed, and met question 1 with the score
+   gone and the streak kept — the one number they came back for was the one
+   thing not saved. Read at load (see the ribbon below); never blocks. */
+try{localStorage.setItem('biq.quiz.last.'+(root.getAttribute('data-slug')||name),JSON.stringify({d:bqday(),sc:sc,n:run.length,iq:G.iq}))}catch(e){}
+res.hidden=false;if(head)head.hidden=true;
+/* The IQ counts up instead of appearing. It is the one number the round was
+   played for, so it arrives last, after the card has risen in. Skipped for
+   reduced motion, and the final text is always the real number: the tween only
+   ever writes values on the way to it. */
+(function(){var bg=res.querySelector('.bq-big'),to=+G.iq;
+if(!bg||!(to>0)||!window.requestAnimationFrame)return;
+if(window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var t0=0;bg.textContent='0';
+function tick(ts){if(!t0)t0=ts;var p=(ts-t0-260)/520;if(p<0)p=0;if(p>1)p=1;
+bg.textContent=String(Math.round(to*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(tick)}
+requestAnimationFrame(tick)})();
+wireRemind(res);
+var m=res.querySelector('[data-more]');if(m)m.addEventListener('click',function(e){e.preventDefault();bqev('clubq-more');start(len,served)});
+var ag=res.querySelector('[data-again]');if(ag)ag.addEventListener('click',function(){bqev('clubq-again');start(len,off)});
+/* The two ways OFF the page. Tracked so that choosing to optimise for staying
+   cannot quietly kill the app funnel without us noticing — the guardrail on
+   the whole rebuild. */
+var outs=res.querySelectorAll('a[href]');
+for(var oi=0;oi<outs.length;oi++)(function(el){el.addEventListener('click',function(){
+if(el.hasAttribute('data-more'))return;var h=el.getAttribute('href');
+/* ⚠️ THE DESTINATION DECIDES, not identity with the play href. Asking "is this
+   the play link?" first was safe only while play could never be /footle — but
+   the pages with no in-app quiz are about to point their play link AT the daily
+   door, and on those pages every daily click would have been logged as
+   clubq-out-play. That is the one comparator this slot is measured against
+   (30 of 208 finishers), so the corruption would have been invisible and would
+   have made the tripwire unreadable. Match the destination first. */
+bqev(h.indexOf('/footle')>=0?'clubq-out-daily':h===play?'clubq-out-play':'clubq-out-store')})})(outs[oi]);
+var sh=res.querySelector('[data-share]');if(sh)sh.addEventListener('click',function(){bqev('clubq-share');
+/* THE AUTHORITY LEVER. Our ranking ceiling is links, not pages — 11 referral
+   sessions in the week to 2026-08-13 — and a score is the one thing a football
+   fan will voluntarily paste into a group chat. Sharing location.href unfurled
+   the club's generic card, identical whether you scored 2 or 10, so there was
+   nothing in the preview worth pasting.
+   /iq/<slug>.<iq>.<score>.<total> is an edge-rendered card carrying the club's
+   colour, the number and the club's own word for it. Humans who tap it land on
+   the CLUB PAGE, not the app — so the loop can produce another share. */
+var u=location.href.split('#')[0].split('?')[0];
+/* Signed cards convert; ask for a first name ONCE, ever. '-' is the
+   "declined" sentinel so cancel is also remembered and never re-asked. */
+var pn='';try{pn=(localStorage.getItem('biq_share_name')||'').trim().slice(0,22)}catch(e){}
+if(!pn){try{var pna=window.prompt(T('namePrompt','Add your first name to the score card? (optional)'),'');
+pn=(pna||'').trim().slice(0,22);localStorage.setItem('biq_share_name',pn||'-')}catch(e){}}
+if(pn==='-')pn='';
+if(cslug){var t=cslug+'.'+G.iq+'.'+sc+'.'+run.length;
+var qp='?n='+encodeURIComponent(name)+'&r='+encodeURIComponent(G.tier);
+if(pn)qp+='&p='+encodeURIComponent(pn);
+if(badge)qp+='&b='+encodeURIComponent(badge);
+if(ccol)qp+='&c='+encodeURIComponent(ccol.replace('#',''));
+u=location.origin+'/iq/'+t+qp}
+var txt=fmt(T('shareTxt','My {name} IQ is {iq} \u2014 {tier} ({sc}/{n}). Beat that.'),{name:name,iq:G.iq,tier:G.tier,sc:sc,n:run.length});
+if(navigator.share){navigator.share({title:fmt(T('quizTitle','{name} quiz'),{name:name}),text:txt,url:u})['catch'](function(){})}
+else if(navigator.clipboard){navigator.clipboard.writeText(txt+' '+u).then(function(){sh.textContent=T('copied','Copied \u2713')})}
+else{window.prompt(T('copyPrompt','Copy your score'),txt+' '+u)}})
+/* Lever 3: the length picker moves OUT of the pre-quiz position and appears
+   here instead. Meeting "How many questions?" before a single question is
+   spending the highest-attention moment of the session on admin — they typed
+   "liverpool quiz" into Google and had already decided. After a round it stops
+   being a toll and becomes an offer to someone who now knows if they like it. */
+if(lenwrap)lenwrap.hidden=false}
+function start(n,from){
+/* Only the FIRST start counts as a start. "Play again" and "Keep going" have
+   their own events, so clubq-start stays a clean session-level denominator:
+   clubq-play/clubq-start = did they engage, clubq-finish/clubq-start = did
+   they get to the end. */
+if(!rounds&&!started){started=1;tag('clubq-len',n);
+/* ⚠️ THE EVENT WAITS FOR A HUMAN; THE QUIZ DOES NOT.
+   start() runs unconditionally at the end of this script (see the bq-live
+   line), so emitting here counted every JS-executing render as a session —
+   including Googlebot's renderer and, verified in the table on 2026-08-21,
+   two PageSpeed Insights runs. bqSynthetic() cannot help: it refuses
+   navigator.webdriver and localhost, and a crawler's headless Chrome is
+   neither. No user-agent blocklist catches a real browser either.
+   A gesture does. Rendering stays immediate so the reader sees the quiz at
+   once; only the MEASUREMENT waits for evidence that a person is present,
+   which makes the denominator robot-proof by construction rather than by
+   enumeration. Same shape the taster uses. */
+/* ⚠️ bqFire/bqOff, NOT fire/off. The first version of this declared a
+   variable named "off" — which is ALREADY module state four hundred lines up,
+   the pagination offset in: var run=[],at=0,off=0,...
+   var is function-scoped, not block-scoped, so it shadowed the offset across
+   the whole of start(), and start() assigns off=from further down. One name,
+   two failures:
+     - off became a number, so the handler threw "off is not a function", the
+       listener never detached, and clubq-start fired on EVERY tap: 30.5
+       events per visitor against 1.1 before the change meant to REDUCE
+       over-counting.
+     - The real offset never reached module scope, so Play again restarted
+       from question 0 instead of serving the next batch. A gameplay
+       regression, caused by a measurement change.
+   Neither showed up in the build: this lives inside a template literal, so
+   ESLint never parses it. Found by reading the numbers the instrument
+   produced, then catching the TypeError in the live page.
+   Prefix anything declared in here. */
+/* Belt to bqOff's braces: at most ONE clubq-start per page load whatever the
+   listener does. 2026-08-23, two days after the detach fix shipped, one
+   visitor still logged 220 starts in four minutes (a cached pre-fix page, most
+   likely) and became 20% of the month's starts on one club. A flag cannot be
+   stale-cached out of. */
+var bqStarted=false;var bqFire=function(){if(bqStarted)return;bqStarted=true;bqev('clubq-start');bqOff()};
+var bqOff=function(){
+try{root.removeEventListener('pointerdown',bqFire);root.removeEventListener('keydown',bqFire);
+root.removeEventListener('touchstart',bqFire)}catch(e){}};
+try{root.addEventListener('pointerdown',bqFire,{once:false});
+root.addEventListener('keydown',bqFire,{once:false});
+root.addEventListener('touchstart',bqFire,{once:false,passive:true})}catch(e){}}
+/* ⚠️ NO BACKTICKS OR DOLLAR-BRACES ANYWHERE IN THIS BLOCK — it lives inside a
+   template literal, so either one ends the string and the build dies with a
+   syntax error pointing at the comment rather than the code.
+   The offset parameter is why start() takes two arguments. "Keep going — 30
+   more" used to
+   call start(20), and start always filled from qs[0] — so a reader who had just
+   answered ten questions was handed those same ten again, followed by ten new
+   ones. The button promised new material and delivered a replay, which is
+   corrosive in exactly the place we are asking someone to stay.
+   Now: "Keep going" advances past what has been served, "Play again" replays
+   the round just finished (same offset), and a fresh length pick restarts. */
+if(from==null)from=0;
+off=from;
+len=n;res.hidden=true;if(head)head.hidden=false;if(lenwrap)lenwrap.hidden=true;
+run=[];sc=0;at=0;streak=0;best=0;
+for(var i=from;i<qs.length&&run.length<n;i++){
+var q=qs[i];run.push({el:q,got:-1});
+var os=q.querySelectorAll('.bq-o');
+/* Restore the LETTER on replay. answer() overwrites the chip with a tick or a
+   cross, so resetting the class alone would leave a board of ticks on the
+   second run through. */
+for(var b=0;b<os.length;b++){os[b].disabled=false;os[b].className='bq-o';os[b].removeAttribute('aria-label');var kr=os[b].querySelector('.k');if(kr)kr.textContent='ABCD'.charAt(b)}
+var sr=q.querySelector('.bq-sr');if(sr)sr.textContent='';
+var w=q.querySelector('.bq-why');if(w)w.hidden=true;
+var nx=q.querySelector('.bq-next');if(nx)nx.hidden=true}
+show()}
+list.addEventListener('click',function(ev){
+var o=ev.target.closest?ev.target.closest('.bq-o'):null;
+if(o&&!o.disabled){var q=o.closest('.bq-q');answer(q,run[at],+o.getAttribute('data-i'));return}
+var nx=ev.target.closest?ev.target.closest('.bq-next'):null;
+if(nx){at++;show();
+/* ⚠️ ALWAYS BRING THE NEW QUESTION INTO VIEW. This used to scroll only when the
+   card had already left the top of the viewport (top<0), which is precisely
+   backwards. "Next question →" sits at the BOTTOM of the answered question, so
+   the reader is looking at the foot of the card when they click; the next
+   question then renders ABOVE that point and, with the card still nominally in
+   view, nothing moved. The click appeared to do nothing.
+   Clarity scored it exactly that way: "Next question →" is the single most
+   dead-clicked element on the club pages by a wide margin, ahead of everything
+   else combined. Not a broken handler — a handler that worked invisibly.
+   Scrolling unconditionally costs a little motion when the card is already
+   framed, and removes an interaction that reads as a dead button. */
+var c=root.querySelector('.bq-card');
+if(c&&c.scrollIntoView){try{c.scrollIntoView({block:'start',behavior:'smooth'})}catch(e){c.scrollIntoView(true)}}}});
+var lens=root.querySelectorAll('.bq-len button');
+for(var i=0;i<lens.length;i++)lens[i].addEventListener('click',function(e){
+var v=+e.currentTarget.getAttribute('data-n');
+for(var j=0;j<lens.length;j++)lens[j].setAttribute('aria-pressed',lens[j]===e.currentTarget?'true':'false');
+start(v,served>=total?0:served)});
+var dl=root.querySelector('.bq-daily');
+if(dl&&total>=24){var dtx=dl.querySelector('.bq-dtx');
+if(dtx){var dd=new Date();
+dtx.appendChild(document.createElement('b')).textContent=fmt(T('todaySet','Today\u2019s {name} set'),{name:name});
+dtx.appendChild(document.createTextNode(fmt(T('freshOrder',' \u00b7 {date} \u2014 a fresh order every day'),{date:dd.toLocaleDateString(root.getAttribute('data-lang')||undefined,{day:'numeric',month:'long'})})));
+dl.hidden=false}}
+/* The ribbon carries its own base text only on 24+ question clubs. On a thin
+   one it is empty, so appending " · day 4" produced a dangling fragment
+   reading "· day 4 ✓". When there is nothing to append to, the
+   streak becomes the ribbon's own label instead. */
+var sv=readStreak(),td=bqday();
+if(dl&&!daily&&sv&&sv.n>=2&&(sv.d===td||sv.d===td-1)){var dx=dl.querySelector('.bq-dtx');
+if(dx){var msg=sv.d===td?fmt(T('dayOk','day {n} \u2713'),{n:sv.n}):fmt(T('dayKeep','day {n} \u2014 keep it going'),{n:sv.n});
+if(dx.textContent){dx.appendChild(document.createTextNode(' · '+msg))}
+else{dx.appendChild(document.createElement('b')).textContent=T('yourStreak','Your streak');
+dx.appendChild(document.createTextNode(' '+msg))}}
+dl.hidden=false}
+/* Today's earlier result, if any — the light done-state. */
+try{var lst=JSON.parse(localStorage.getItem('biq.quiz.last.'+(root.getAttribute('data-slug')||name))||'null');
+if(dl&&lst&&lst.d===td&&lst.n){var lx=dl.querySelector('.bq-dtx');
+if(lx){var lmsg=fmt(T('earlier','earlier today {sc} of {n}, IQ {iq}'),{sc:lst.sc,n:lst.n,iq:lst.iq});
+if(lx.textContent){lx.appendChild(document.createTextNode(' · '+lmsg))}
+else{lx.appendChild(document.createElement('b')).textContent=T('youPlayed','You played');lx.appendChild(document.createTextNode(' '+lmsg))}
+dl.hidden=false}}}catch(e){}
+if(daily){var played=null;try{played=JSON.parse(localStorage.getItem('biq_daily_'+daily)||'null')}catch(e){}
+if(played&&typeof played.score==='number'){root.classList.add('bq-live');dailyCard(played.score,total,false);return}}
+root.classList.add('bq-live');start(daily?total:Math.min(10,total));
+})();</script>
+</section>
+</section></div>
+</div>
+</section>
+<section class="sec narrow" id="play">
+<h2>Gioca il quiz sulla Juventus</h2>
+<p class="sub">Tocca una risposta per controllare — esito immediato e la storia che c’è dietro.</p>
+<ol class="qa-list">
+<li class="qa" data-a="2">
+<p class="q">Quale attaccante soprannominato «Pablito», capocannoniere del Mondiale 1982, era in quel momento un giocatore della Juventus?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Bruno Conti</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Franco Causio</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Paolo Rossi</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Roberto Bettega</span></button></div>
+<p class="qa-why">Rossi trascinò l’Italia al Mondiale 1982 e vinse il Pallone d’Oro di quell’anno mentre giocava nella Juventus.</p>
+</li>
+<li class="qa" data-a="0">
+<p class="q">Chi guidò la Juventus al trionfo in Champions League nel 1996 e in seguito vinse il Mondiale 2006 con l’Italia?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Marcello Lippi</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Giovanni Trapattoni</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Carlo Ancelotti</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Fabio Capello</span></button></div>
+<p class="qa-why">Lippi portò la Juve alla Champions League 1996 e raggiunse altre due finali, prima di guidare l’Italia al Mondiale 2006.</p>
+</li>
+<li class="qa" data-a="1">
+<p class="q">L’arrivo di Andrea Pirlo nel 2011 è spesso considerato la scintilla della dinastia dei nove Scudetti. Cosa rese quel trasferimento così clamoroso?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Fu scambiato con un giocatore della Primavera</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Arrivò a parametro zero, scartato dal Milan</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Uscì dal ritiro per firmare</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Costò una cifra record per l’Italia</span></button></div>
+<p class="qa-why">Il Milan lasciò partire il regista gratis pensando che fosse finito; con Conte rinacque e orchestrò lo Scudetto che chiuse il digiuno post-Calciopoli.</p>
+</li>
+<li class="qa" data-a="2">
+<p class="q">Quale ex capitano bianconero tornò da allenatore e vinse i primi tre dei nove Scudetti consecutivi (<span style="white-space:nowrap">2012-2014</span>)?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Massimiliano Allegri</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Didier Deschamps</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Antonio Conte</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Andrea Pirlo</span></button></div>
+<p class="qa-why">Conte, grande centrocampista della Juve da giocatore, avviò la dinastia del nove di fila con tre titoli consecutivi prima di dimettersi nel 2014.</p>
+</li>
+<li class="qa" data-a="2">
+<p class="q">Pavel Nedvěd, icona del centrocampo bianconero, ebbe un soprannome che celebrava insieme la nazionalità e la corsa incessante. Quale?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Il Cannone Ceco</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Il Treno di Praga</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Furia Ceca</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Il Tornado</span></button></div>
+<p class="qa-why">«Furia Ceca» descriveva il motore instancabile di Nedvěd; vinse il Pallone d’Oro 2003 ma era squalificato per la finale di Champions persa dalla Juve quell’anno.</p>
+</li>
+<li class="qa" data-a="0">
+<p class="q">Quale prolifico attaccante francese formò una coppia letale con Del Piero e detiene un primato realizzativo bianconero degli anni Duemila?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">David Trezeguet</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Nicolas Anelka</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Djibril Cissé</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Thierry Henry</span></button></div>
+<p class="qa-why">Trezeguet segnò 171 gol con la Juve (miglior marcatore straniero del club, superando Sívori) e restò celebremente anche nella stagione di Serie B dopo Calciopoli, aiutando la risalita immediata.</p>
+</li>
+<li class="qa" data-a="2">
+<p class="q">Nel 2018 la Juventus batté il record di trasferimento della Serie A prelevando dal Real Madrid uno dei migliori al mondo per oltre 100 milioni. Chi?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Matthijs de Ligt</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Gonzalo Higuaín</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Cristiano Ronaldo</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Paulo Dybala</span></button></div>
+<p class="qa-why">A 33 anni, il trasferimento da oltre 100 milioni di Ronaldo doveva portare la Champions; non arrivò mai, ma fu capocannoniere della Serie A nel 2020-21.</p>
+</li>
+<li class="qa" data-a="3">
+<p class="q">Quale soprannome si guadagnò l’attaccante argentino Paulo Dybala nella sua carriera bianconera?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">La Pulga</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">El Pibe</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">El Flaco</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">La Joya</span></button></div>
+<p class="qa-why">«La Joya» (Il Gioiello) si adattava al talento di Dybala a Torino; «La Pulga» è di Messi e «El Pibe» di Maradona.</p>
+</li>
+<li class="qa" data-a="0">
+<p class="q">Quale centrocampista francese arrivò a parametro zero dal Manchester United nel 2012, per poi essere rivenduto allo stesso club a cifre enormi nel 2016?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Paul Pogba</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Blaise Matuidi</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">N’Golo Kanté</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Adrien Rabiot</span></button></div>
+<p class="qa-why">Pogba arrivò gratis, divenne una stella a Torino e tornò allo United nel 2016 per circa 105 milioni — un affare eccellente per la Juve.</p>
+</li>
+<li class="qa" data-a="0">
+<p class="q">Lo Stadio delle Alpi, casa bianconera dal 1990 al 2006, era così detestato che il club finì per demolirlo. Qual era il difetto principale?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">La pista d’atletica teneva i tifosi lontani dal campo</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Conteneva meno di 10.000 spettatori</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Non aveva copertura</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Era fuori dai confini della città</span></button></div>
+<p class="qa-why">Costruito per il Mondiale 1990 con pista d’atletica e visuali pessime, creava un’atmosfera fredda; la Juve lo sostituì nel 2011 con lo Juventus Stadium di proprietà (dal 2017 Allianz Stadium).</p>
+</li>
+<li class="qa" data-a="1">
+<p class="q">La Juventus fu il primo club al mondo a vincere tutte e tre le maggiori competizioni UEFA della sua epoca — Coppa dei Campioni, Coppa delle Coppe e quale altra?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Solo la Supercoppa</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">La Coppa UEFA</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">La Coppa Latina</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">La Coppa Intertoto</span></button></div>
+<p class="qa-why">Entro il 1985 la Juve aveva completato l’insieme di Coppa dei Campioni, Coppa delle Coppe e Coppa UEFA — prima squadra di sempre (riconosciuta con la Targa UEFA nel 1988), aggiungendo poi Supercoppa e Intercontinentale.</p>
+</li>
+</ol>
+</section>
+
+<section class="sec"><div class="appband">
+<div class="appband-in">
+<h2>Pensi di conoscere la Vecchia Signora? Dimostralo nell’app.</h2>
+<p>Serie di vittorie, 1v1 dal vivo, un punteggio su 99 — e tutti i quiz in un’unica app. L’app è in inglese.</p>
+<a class="store-badge" href="https://apps.apple.com/app/id6775975961" rel="noopener" target="_blank">
+<img src="/badges/app-store.svg" alt="Download on the App Store" width="120" height="40" loading="lazy">
+</a>
+<a class="store-badge" href="https://play.google.com/store/apps/details?id=app.balliq" rel="noopener" target="_blank">
+<img src="/badges/google-play.png" alt="Get it on Google Play" width="134" height="40" loading="lazy">
+</a>
+</div>
+</div></section>
+
+<section class="sec narrow" id="about-club">
+<h2>Informazioni sul quiz Juventus</h2>
+<div class="prose">
+<p>Il club più titolato d’Italia, e quello che divide di più. Questo quiz gratuito attraversa tutte le epoche bianconere: le strisce arrivate dal Notts County, il triennio di Platini con tre Palloni d’Oro di fila, Baggio e Del Piero, la Champions League 1996 vinta ai rigori con l’Ajax, i 102 punti di Conte e i nove Scudetti consecutivi.</p>
+<p>Le domande diventano davvero difficili. Dove la storia del club è controversa — e in parte lo è — preferiamo non pubblicare la domanda piuttosto che prendere posizione. Va online solo ciò che si può verificare.</p>
+<p>Ogni risposta del set Juventus ha una spiegazione scritta: anche sbagliando si impara qualcosa su come la Juve ha vinto quello che ha vinto.</p>
+<p class="stats">Le domande sulla Juventus in Ball IQ coprono tre livelli di difficoltà — facile, medio e difficile — tutte con spiegazione.</p>
+</div>
+</section>
+
+<section class="sec narrow" id="quiz-questions">
+<h2>Quanto conosci davvero la Juve?</h2>
+<p class="sub">Tocca una risposta per controllare — esito immediato e la storia che c’è dietro.</p>
+<ol class="qa-list">
+<li class="qa" data-a="1">
+<p class="q">In quale città del Nord Italia ha sede la Juventus?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Milano</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Torino</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Bologna</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Genova</span></button></div>
+<p class="qa-why">La Juventus ha sede a Torino dalla fondazione e condivide la città con i rivali del Torino.</p>
+</li>
+<li class="qa" data-a="0">
+<p class="q">Le iconiche strisce bianconere furono copiate da un club inglese, dopo che le maglie rosa originali continuavano a stingersi in lavanderia. Da quale club?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Notts County</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">West Bromwich Albion</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Newcastle United</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Fulham</span></button></div>
+<p class="qa-why">Un inglese del club, Tom Savage, si fece spedire da un conoscente un set di maglie del Notts County — il più antico club professionistico del mondo — intorno al 1903, e le strisce rimasero.</p>
+</li>
+<li class="qa" data-a="0">
+<p class="q">Il soprannome «La Vecchia Signora» contiene un’ironia di fondo. Quale?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">In latino «Juventus» significa letteralmente «gioventù»</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">È il più giovane fra i grandi club italiani</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Fu fondato da un gruppo di operai torinesi</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Il primo presidente aveva più di settant’anni</span></button></div>
+<p class="qa-why">«Juventus» in latino vuol dire gioventù: un club che porta il nome dei giovani è diventato affettuosamente la Vecchia Signora, soprannome che di solito si fa risalire alla metà degli anni Trenta, quando i campioni della squadra non erano più giovanissimi.</p>
+</li>
+<li class="qa" data-a="3">
+<p class="q">Quale regista della Juventus vinse tre Palloni d’Oro consecutivi nel 1983, 1984 e 1985?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Zinedine Zidane</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Roberto Baggio</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Pavel Nedvěd</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Michel Platini</span></button></div>
+<p class="qa-why">Il tris di Platini, vinto interamente da giocatore della Juventus, ne fece il calciatore dominante in Europa a metà anni Ottanta.</p>
+</li>
+<li class="qa" data-a="0">
+<p class="q">Roberto Baggio, stella bianconera dei primi anni Novanta, aveva un soprannome poetico legato alla pettinatura e alla fede buddhista. Quale?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Il Divin Codino</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Il Pinturicchio</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Re Leone</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Il Fenomeno</span></button></div>
+<p class="qa-why">«Il Divin Codino» univa il taglio di capelli e la devozione quasi religiosa che ispirava; «Il Pinturicchio» era invece il soprannome di Del Piero.</p>
+</li>
+<li class="qa" data-a="3">
+<p class="q">La Juventus vinse la Champions League 1996 contro l’Ajax ai rigori, a Roma. Quale portiere fu l’eroe, parando due tiri dal dischetto?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Edwin van der Sar</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Gianluigi Buffon</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Stefano Tacconi</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Angelo Peruzzi</span></button></div>
+<p class="qa-why">Peruzzi respinse i tiri di Davids e Silooy, e Vladimir Jugović trasformò il rigore decisivo che diede alla Juve il secondo — e finora ultimo — titolo di campione d’Europa.</p>
+</li>
+<li class="qa" data-a="1">
+<p class="q">A fine anni Novanta un futuro Galactico del Real Madrid brillò alla Juventus con Marcello Lippi, prima di un trasferimento record. Chi?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Ronaldo</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Zinedine Zidane</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Roberto Carlos</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Luís Figo</span></button></div>
+<p class="qa-why">Zidane vinse due Scudetti a Torino prima del trasferimento record mondiale al Real Madrid nel 2001, dove un anno dopo segnò quella famosa volée in finale di Champions.</p>
+</li>
+<li class="qa" data-a="3">
+<p class="q">Nel <span style="white-space:nowrap">2013-14</span> la Juventus di Antonio Conte stabilì un record di Serie A che resiste ancora. Quale?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">100 gol e zero subiti in casa</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Vincere tutte le trasferte</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Una stagione da imbattuti senza pareggi</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">102 punti in una sola stagione</span></button></div>
+<p class="qa-why">I 102 punti (33 vittorie su 38) superarono il precedente primato dell’Inter di 97; quell’estate Conte sorprese tutti dimettendosi.</p>
+</li>
+<li class="qa" data-a="3">
+<p class="q">La rivalità della Juventus con quale club non cittadino è conosciuta come «Derby d’Italia»?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Roma</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Torino</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">Milan</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">Inter</span></button></div>
+<p class="qa-why">Il giornalista Gianni Brera coniò «Derby d’Italia» per Juventus-Inter, all’epoca le uniche due squadre mai retrocesse (prima della penalizzazione bianconera del 2006).</p>
+</li>
+<li class="qa" data-a="3">
+<p class="q">Gianluigi Buffon ha passato gran parte della carriera come portiere e capitano della Juventus, ma un trofeo importante gli è sempre sfuggito lì. Quale?</p>
+<div class="qa-opts"><button class="to" type="button" data-i="0"><span class="tl">A</span><span class="tt">Il premio di miglior portiere italiano</span></button><button class="to" type="button" data-i="1"><span class="tl">B</span><span class="tt">Lo Scudetto</span></button><button class="to" type="button" data-i="2"><span class="tl">C</span><span class="tt">La Coppa Italia</span></button><button class="to" type="button" data-i="3"><span class="tl">D</span><span class="tt">La Champions League</span></button></div>
+<p class="qa-why">Buffon raggiunse la finale di Champions con la Juve nel 2003, 2015 e 2017 — perdendole tutte e tre — e si ritirò senza l’unico trofeo di club che desiderava di più.</p>
+</li>
+</ol>
+<script>(function(){
+/* ⚠️ IDEMPOTENT ON PURPOSE — this block registers a document-level click
+   listener, and it is now emitted from two places: renderQA() (wherever a
+   taster exists) and the list-page template (so the 13 list pages with no
+   taster can still measure their CTA). Without this guard those two would both
+   fire on the same page and every outbound click would count twice. A gate
+   firing 30.5x per visitor has already happened here once; do not remove it. */
+if(window.__biqQaTrack)return;window.__biqQaTrack=1;
+function biqSurface(){try{
+var seg=location.pathname.split('/').filter(Boolean);
+if(seg[0]==='lists')return 'list-page';
+if(seg[0]&&seg[0].length===2&&seg[1])return 'localised';
+if(seg[0]==='questions')return 'questions-page';
+return 'taster';
+}catch(e){return 'taster'}}
+function qSyn(){try{
+if(navigator.webdriver===true)return true;
+var h=location.hostname;return h==='localhost'||h==='127.0.0.1'||h==='[::1]';
+}catch(e){return false}}
+function qVid(){try{
+var v=localStorage.getItem('biq_vid');
+if(!v){v=(window.crypto&&window.crypto.randomUUID)?window.crypto.randomUUID():null;
+if(!v)return null;localStorage.setItem('biq_vid',v)}
+return (v&&v.length===36)?v:null;
+}catch(e){return null}}
+function qev(n,x){
+if(qSyn())return;
+try{if(window.clarity)window.clarity('event',n)}catch(e){}
+var meta={surface:biqSurface()};
+if(x)for(var xk in x){if(Object.prototype.hasOwnProperty.call(x,xk))meta[xk]=x[xk]}
+try{
+var seg=location.pathname.split('/').filter(Boolean);
+if(seg[1])meta.slug=seg[1];
+var lg=document.documentElement.getAttribute('lang');if(lg)meta.lang=lg;
+}catch(e){}
+try{if(window.biqTrack)window.biqTrack(n,meta)}catch(e){}
+try{fetch('https://blcisypmngimqkwxrrdm.supabase.co/rest/v1/rpc/record_funnel_event',{method:'POST',keepalive:true,
+headers:{'content-type':'application/json','apikey':'sb_publishable_FluGERu-3n3KSIlgM37Jbg_P0KhDsiR','authorization':'Bearer sb_publishable_FluGERu-3n3KSIlgM37Jbg_P0KhDsiR'},
+body:JSON.stringify({p_event:n,p_meta:meta,p_visitor:qVid()})}).catch(function(){})}catch(e){}}
+var qSeen=false;
+window.__biqListAnswered=function(){if(qSeen)return;qSeen=true;qev('list-answered')};
+/* Answering ONE question and answering ALL FIVE are different levels of
+   intent, and only the first was ever recorded — so "they engaged but did not
+   convert" and "they tried one and left" were the same row. */
+var qFin=false;
+window.__biqListFinished=function(s,t){if(qFin)return;qFin=true;qev('list-finished',{score:s,total:t})};
+/* A tap through to the product from a list page — the step the whole surface
+   exists to produce, and the one nobody could count. */
+document.addEventListener('click',function(e){
+var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;
+if(!a)return;var h=a.getAttribute('href')||'';
+/* Match on the RESOLVED hostname, never a substring of the href: the string
+   "https://play.google.com/..." contains "/play" at index 7, so an href-first
+   test scored every Play Store badge as a web-app click. Store branch first,
+   exact host, so a substring can never win again. /get redirects to /play, so
+   it belongs with the web app. */
+/* The .bq widget logs its own taster-out-play for links inside it; counting the
+   same tap here as list-out-play made 31 of 41 rows twins (bloodhound 2026-09-08). */
+if(a.closest&&a.closest('.bq'))return;
+var qh=(a.hostname||'');
+if(qh==='play.google.com'||qh==='apps.apple.com')qev('list-out-store');
+/* /get gets its OWN event and is deliberately not folded into either side.
+   api/get.js is platform-aware: iPhone -> App Store, Android -> Play, desktop
+   -> /play. So the same href is a store hop for most of our traffic and a
+   web-app click for the rest, and calling it either one would be a number that
+   looks precise and is wrong. Counted separately; resolve it against the
+   platform breakdown when reading. */
+else if(h.indexOf('/get')>-1)qev('list-out-get');
+else if(h.indexOf('/play')>-1)qev('list-out-play');
+},true);
+})();</script>
+<script>(function(){
+var cs=document.querySelectorAll('.qa[data-a]');
+if(!cs.length)return;
+var list=cs[0].closest('.qa-list'),total=cs.length,answered=0,score=0;
+function finish(){
+if(!list||document.getElementById('qa-done'))return;
+var d=document.createElement('div');
+d.id='qa-done';d.className='qa-done';
+d.innerHTML='<div class="qa-done-h">'+score+' of '+total+'</div>'
++'<p class="qa-done-s">There are thousands more, and a new one every day.</p>'
++'<a class="qa-done-go" href="https://balliq.app/play">Keep playing — free in your browser \u2192</a>'
++'<a class="qa-done-alt" href="https://balliq.app/get" rel="noopener">Get the app</a>';
+list.parentNode.insertBefore(d,list.nextSibling);
+try{window.__biqListFinished&&window.__biqListFinished(score,total)}catch(e){}}
+for(var c=0;c<cs.length;c++){(function(card){
+var a=+card.getAttribute('data-a'),bs=card.querySelectorAll('.to'),w=card.querySelector('.qa-why'),done=false;
+if(w)w.hidden=true;
+function pick(ev){
+if(done)return;done=true;
+var k=+ev.currentTarget.getAttribute('data-i');
+for(var b=0;b<bs.length;b++){bs[b].disabled=true;
+if(b===a){bs[b].className='to correct';bs[b].insertAdjacentHTML('beforeend','<span class="tm">\u2713</span>')}
+else if(b===k){bs[b].className='to wrong';bs[b].insertAdjacentHTML('beforeend','<span class="tm">\u2717</span>')}
+else{bs[b].className='to dim'}}
+if(w)w.hidden=false;
+answered++;if(k===a)score++;
+try{window.__biqListAnswered&&window.__biqListAnswered()}catch(e){}
+if(answered===total)finish();}
+for(var b=0;b<bs.length;b++)bs[b].addEventListener('click',pick)})(cs[c])}
+})();</script>
+</section>
+<section class="sec narrow">
+<h2>La stessa pagina in inglese</h2>
+<p class="sub">Questa è la versione italiana del nostro quiz sulla Juventus. Tutte le domande in originale: <a href="https://balliq.app/quiz/juventus/" hreflang="en">Juventus quiz (English)</a></p>
+</section>
+<section class="sec narrow">
+<h2>Quiz Juventus — Domande frequenti</h2>
+<div class="faq">
+<div data-nosnippet><details><summary>Il quiz sulla Juventus è gratuito?<span class="ind" aria-hidden="true">+</span></summary><div class="ans">Sì. Si gioca direttamente nel browser, senza registrarsi e senza scaricare nulla. Tutte le domande di questa pagina sono gratuite.</div></details></div>
+<div data-nosnippet><details><summary>Quali argomenti copre il quiz?<span class="ind" aria-hidden="true">+</span></summary><div class="ans">Le origini e le strisce bianconere, l’era Agnelli, Platini e gli anni Ottanta, Baggio e Del Piero, la Champions League 1996, Zidane e Nedvěd, il ritorno dopo Calciopoli, i nove Scudetti consecutivi e gli anni di Cristiano Ronaldo. Si parte dal facile e si arriva a domande davvero toste.</div></details></div>
+<details><summary>Da dove vengono le domande?<span class="ind" aria-hidden="true">+</span></summary><div class="ans">Nascono da ricerche sulle fonti e sono verificate una per una. Ogni informazione passa due controlli indipendenti prima di essere pubblicata; se un dato non si riesce a verificare, la domanda non esce.</div></details>
+<details><summary>L’app Ball IQ è in italiano?<span class="ind" aria-hidden="true">+</span></summary><div class="ans">Non ancora: questa pagina è in italiano, ma l’app è in inglese. Stiamo misurando l’interesse prima di tradurla — se sei arrivato fin qui, ci stai già aiutando a decidere.</div></details>
+</div>
+</section>
+
+</main>
+<script>(function(){var a=document.querySelector('a[data-scrollto]');if(!a)return;a.addEventListener('click',function(e){var t=document.querySelector(a.getAttribute('href'));if(!t)return;e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'});var o=t.querySelector('.to');if(o)setTimeout(function(){o.focus({preventScroll:true})},420)})})();</script>
+<footer class="fd-foot"><div class="fd-w fd-foot-in">
+<div class="fd-foot-col"><h3>Giochi</h3><a href="https://balliq.app/football-wordle/">Footle</a><a href="https://balliq.app/daily-football-quiz/">Daily 7</a><a href="https://balliq.app/transfer-trail/">Transfer Trail</a><a href="https://balliq.app/mystery-player/">Mystery Player</a><a href="https://balliq.app/football-grid/">Football Grid</a><a href="https://balliq.app/xi/">Guess the XI</a><a href="https://balliq.app/quiz/clubs/">Club Quiz</a><a href="https://balliq.app/quiz/">League Quiz</a><a href="https://balliq.app/play?game=classic">Classic</a><a href="https://balliq.app/play?game=survival">Survival</a><a href="https://balliq.app/play?game=hotstreak">Hot Streak</a><a href="https://balliq.app/play?game=stadiums">Stadiums</a><a href="https://balliq.app/quiz/legends/">Legends</a><a href="https://balliq.app/play?game=chaos">Chaos</a><a href="https://balliq.app/play?game=online">Play a friend</a></div>
+<div class="fd-foot-col"><h3>Quiz</h3><a href="https://balliq.app/quiz/premier-league/">Premier League</a><a href="https://balliq.app/quiz/la-liga/">La Liga</a><a href="https://balliq.app/quiz/serie-a/">Serie A</a><a href="https://balliq.app/quiz/bundesliga/">Bundesliga</a><a href="https://balliq.app/quiz/ligue-1/">Ligue 1</a><a href="https://balliq.app/quiz/super-lig/">Süper Lig</a><a href="https://balliq.app/quiz/primeira-liga/">Primeira Liga</a><a href="https://balliq.app/quiz/champions-league/">Champions League</a><a href="https://balliq.app/quiz/world-cup/">World Cup</a><a href="https://balliq.app/quiz/euros/">Euros</a><a href="https://balliq.app/quiz/clubs/">Clubs by league</a><a href="https://balliq.app/football-quiz/">Football quiz</a></div>
+<div class="fd-foot-col"><h3>Scopri</h3><a href="https://balliq.app/quiz/">Football quiz</a><a href="https://balliq.app/quiz/clubs/">Clubs by league</a><a href="https://balliq.app/football-wordle/answer/">Today's Footle answer</a><a href="https://balliq.app/daily-football-quiz/answers/">Daily 7 answers</a><a href="https://balliq.app/lists/copa-libertadores-winners/">Copa Libertadores Winners: Every Champion by Year (1960–2026)</a><a href="https://balliq.app/lists/ballon-dor-winners/">Ballon d'Or Winner (1956–2026)</a><a href="https://balliq.app/lists/bundesliga-top-scorers/">Bundesliga Top Scorers by Season (1963-64 to 2025-26)</a><a href="https://balliq.app/lists/champions-league-top-scorers/">Champions League Top Scorer Every Season (1955-56 to 2025-26)</a><a href="https://balliq.app/lists/">All lists</a></div>
+<div class="fd-foot-col"><h3>Ball IQ</h3><a href="https://balliq.app/about/">Informazioni</a><a href="https://balliq.app/contact/">Contatti</a><a href="https://balliq.app/fun-facts/">Football facts</a><a href="https://balliq.app/football-quotes/">Football quotes</a><a href="https://balliq.app/club-nicknames/">Club nicknames</a><a href="https://balliq.app/study/football-trivia-memory/">Trivia memory study</a><a href="https://balliq.app/privacy.html">Privacy</a><a href="https://balliq.app/terms/">Termini</a><span class="fd-foot-app"><a class="fd-foot-badge" href="https://apps.apple.com/app/id6775975961" rel="noopener" target="_blank" data-store="ios"><img src="/badges/app-store.svg" alt="Download on the App Store" width="120" height="40" loading="lazy"></a><a class="fd-foot-badge" href="https://play.google.com/store/apps/details?id=app.balliq" rel="noopener" target="_blank" data-store="android"><img src="/badges/google-play.png" alt="Get it on Google Play" width="134" height="40" loading="lazy"></a></span></div>
+</div>
+<div class="fd-w fd-foot-line">Un quiz di calcio indipendente, realizzato da una sola persona. Nessuna affiliazione, approvazione o associazione con FIFA, UEFA, Premier League, La Liga, Serie A, Bundesliga o qualsiasi club; i nomi servono a identificare gli argomenti dei quiz.</div>
+</footer><script>(function(){try{
+/* ⚠️ page LABEL: the clubs directory is /quiz/ (200). It was classified as
+   '/quizzes/', a path that 404s, so every store-out from the directory filed as
+   a CLUB page (the prefix test caught it). Exact match tested before the prefix.
+   ⚠️ THE GATE THIS SHIPPED WITHOUT. store-out is injected by shellFooter into
+   EVERY page carrying the site shell — every generated page and every served
+   answer page — and it sat beside three gated emitters with no guard of its
+   own, so robots, crawlers and local dev all wrote prod rows. Found by
+   scripts/audit-instruments.mjs, which exists because this class kept
+   recurring: a guard applied to one writer and not its sibling.
+   Same two signals as gSyn/qSyn/bqSynthetic elsewhere, and the same honest
+   limit — it refuses drivers and localhost, not a headless crawler. */
+function sSyn(){try{
+if(navigator.webdriver===true)return true;
+var h=location.hostname;return h==='localhost'||h==='127.0.0.1'||h==='[::1]';
+}catch(e){return false}}
+/* The shared visitor id, same key and shape as bqVid/gVid. store-out was the ONE
+   web emitter sending p_visitor:null (6 of 6 rows, 14 days), so a store tap
+   could never be joined to the visit that produced it. */
+function sVid(){try{
+var v=localStorage.getItem('biq_vid');
+if(!v){v=(window.crypto&&window.crypto.randomUUID)?window.crypto.randomUUID():null;
+if(!v)return null;localStorage.setItem('biq_vid',v)}
+return (v&&v.length===36)?v:null;
+}catch(e){return null}}
+if(sSyn())return;
+/* ⚠️ SHARED, so the finder does not grow a writer with its own guard. Same
+   reason the Football Grid borrows the quiz engine's: defect class (a) in the
+   instrument register is a guard applied to one writer and not its sibling,
+   and store-out itself was that defect once — it sat beside three gated
+   emitters with none of its own and wrote prod rows from robots and localhost
+   for fourteen days. One writer, one guard. */
+function biqShellEv(n,m){try{
+if(sSyn())return;
+fetch('https://blcisypmngimqkwxrrdm.supabase.co/rest/v1/rpc/record_funnel_event',{method:'POST',keepalive:true,
+headers:{'content-type':'application/json','apikey':'sb_publishable_FluGERu-3n3KSIlgM37Jbg_P0KhDsiR','authorization':'Bearer sb_publishable_FluGERu-3n3KSIlgM37Jbg_P0KhDsiR'},
+body:JSON.stringify({p_event:n,p_meta:m||{},p_visitor:sVid()})}).catch(function(){})}catch(e){}}
+window.__biqShellEv=biqShellEv;
+var P=location.pathname,T=P==='/quiz/'?'directory':P.indexOf('/quiz/')===0?'club':P.indexOf('/lists/')===0?'list':P.indexOf('/football-wordle/')===0?'footle-answer':P.indexOf('/daily-football-quiz/')===0?'daily-answer':P==='/'?'home':'other';
+/* STORE TAPS IN CLARITY (16 Oct 2026): store_tap plus a store tag, the same
+   listener index.html runs for the app (keep the two in step). A /get link
+   (the header pill, the burger entry) names its store by this phone's user
+   agent, as api/get.js does, and is a Clarity event only: store-out keeps
+   meaning a direct store link, so its rows do not change. __biqStoreTap keeps
+   a page from ever running both copies. */
+var cTap=!window.__biqStoreTap;window.__biqStoreTap=1;
+function cStore(a){var h=a.href||'';
+if(h.indexOf('apps.apple.com')>-1)return 'ios';if(h.indexOf('play.google.com')>-1)return 'android';
+if(a.pathname==='/get'&&(a.host===location.host||/(^|\.)balliq\.app$/.test(a.hostname))){var u=navigator.userAgent||'';
+return /iPhone|iPad|iPod/.test(u)||(/Macintosh/.test(u)&&navigator.maxTouchPoints>1)?'ios':/Android/.test(u)?'android':null}
+return null}
+document.addEventListener('click',function(e){
+if(!cTap||sSyn())return;
+var a=e.target&&e.target.closest&&e.target.closest('a[href]');
+var st=a&&cStore(a);if(!st)return;
+try{window.clarity('event','store_tap');window.clarity('set','store',st)}catch(x){}
+},true);
+document.addEventListener('click',function(e){
+var a=e.target&&e.target.closest&&e.target.closest('a[href*="apps.apple.com"],a[href*="play.google.com"]');
+if(!a)return;
+var meta={store:a.href.indexOf('apps.apple.com')>-1?'ios':'android',page:T,
+where:/mini/.test(a.className)?'mini':a.closest('.appband')?'appband':a.closest('.fd-foot,footer')?'footer':'other'};
+fetch('https://blcisypmngimqkwxrrdm.supabase.co/rest/v1/rpc/record_funnel_event',{method:'POST',keepalive:true,
+headers:{'content-type':'application/json','apikey':'sb_publishable_FluGERu-3n3KSIlgM37Jbg_P0KhDsiR','authorization':'Bearer sb_publishable_FluGERu-3n3KSIlgM37Jbg_P0KhDsiR'},
+body:JSON.stringify({p_event:'store-out',p_meta:meta,p_visitor:sVid()})}).catch(function(){});
+},true);}catch(e){}})();</script>
+<script>(function(){try{
+var S=['us','gb','no','de','es','fr','it','br','tr','id','nl','se','dk','fi','ie','pt','pl','ca','au','mx','ar','in','za','be','at','ch','cz','gr','hu','ro','sa','ae'];
+var r=((new Intl.Locale(navigator.language).region)||'').toLowerCase();
+if(S.indexOf(r)<0)return;
+var a=document.querySelectorAll('a[href*="apps.apple.com"]');
+for(var i=0;i<a.length;i++){a[i].href=a[i].href.replace(/^https:\/\/apps\.apple\.com\/(?:[a-z]{2}\/)?app\//,'https://apps.apple.com/'+r+'/app/');}
+}catch(e){}})();</script>
+</body></html>

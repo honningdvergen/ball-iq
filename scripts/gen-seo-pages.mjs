@@ -141,6 +141,7 @@ import { LEAGUES } from './seo/leagues.mjs';
 import { competitionFor } from './seo/club-competition.mjs';
 import { PRUNED, noindexHtml, prunedOn } from './seo/prune.mjs';
 import { lastmodFor, lastmodForHtml, contentKeyOf, flushLastmodStore, niceDate } from './seo/lastmod.mjs';
+const FROZEN_PAGES = ['it/quiz/juventus', 'it/quiz/ac-milan'];
 // Footle answer schedule + the real grading function, for the playable practice
 // board on /football-wordle/. Importing the GAME's own module is deliberate:
 // the grader is inlined from `gradeWordleGuess.toString()` rather than rewritten,
@@ -6580,6 +6581,20 @@ async function main() {
     const file = resolve(DIST, `.${path}`, path.endsWith('/') ? 'index.html' : '');
     if (!existsSync(file)) throw new Error(`[gen-seo] pruned page ${path} was not built: delete its line in scripts/seo/prune.mjs`);
     writeFileSync(file, noindexHtml(readFileSync(file, 'utf8')), 'utf8');
+  }
+  // ⚠️ FROZEN PAGES (Alex + ChatGPT, 19 Dec 2026): /it/quiz/juventus/ and
+  // /it/quiz/ac-milan/ are our only non-brand winners in Google (positions
+  // 1.6-4.5, 17-57% CTR). They are served byte for byte as Google saw them on
+  // 19 Dec (production build fb41c54b), whatever the shared shell and quiz
+  // engine do meanwhile, and their sitemap date does not move. The pages are
+  // self-contained (inline CSS and JS). To change one on purpose, delete its
+  // copy under scripts/seo/frozen/ in its own dated commit with a changelog line.
+  for (const rel of FROZEN_PAGES) {
+    const src = resolve(ROOT, 'scripts/seo/frozen', rel, 'index.html');
+    const out = resolve(DIST, rel, 'index.html');
+    if (!existsSync(src)) throw new Error(`[gen-seo] frozen page ${rel} has no copy in scripts/seo/frozen/`);
+    if (!existsSync(out)) throw new Error(`[gen-seo] frozen page ${rel} was not built`);
+    writeFileSync(out, readFileSync(src, 'utf8'), 'utf8');
   }
   // /questions/ pages are canonicalised to their /quiz/ twins and OUT of the
   // sitemap again (21 Oct 2026, after the 20 Oct drop): see buildClubQuestionsPage.
